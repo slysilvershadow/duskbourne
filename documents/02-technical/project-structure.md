@@ -68,7 +68,9 @@ duskbourne/
 ## Directory Explanations
 
 ### src/
+
 Contains all source code for the game engine and simulation.
+
 - **core/**: Fundamental systems like ECS, simulation loop, and rendering.
 - **world/**: World generation, biomes, geology, and environmental systems.
 - **agents/**: Agent AI, genetics, professions, and behavior systems.
@@ -77,31 +79,41 @@ Contains all source code for the game engine and simulation.
 - **utils/**: Shared utility functions and helper classes.
 
 ### assets/
+
 All game assets organized by type.
+
 - **textures/**: Image files for terrain, objects, and UI.
 - **models/**: 3D model files for characters, structures, and props.
 - **audio/**: Sound effects, ambient sounds, and music tracks.
 - **ui/**: User interface elements and fonts.
 
 ### tests/
+
 Comprehensive testing suite.
+
 - **unit/**: Individual component tests.
 - **integration/**: System interaction tests.
 - **performance/**: Benchmarking and optimization tests.
 
 ### build/
+
 Build system and deployment tools.
+
 - **scripts/**: Automation scripts for building and deploying.
 - **configs/**: Build configuration files for different platforms.
 - **releases/**: Final build outputs for distribution.
 
 ### documents/
+
 Project documentation (current structure maintained).
+
 - Organized by topic areas with numbered directories.
 - Includes design documents, technical specs, and world-building lore.
 
 ### progress/
+
 Development tracking and planning documents.
+
 - Consolidation plans, summaries, and progress reports.
 - Language reference updates and testing reports.
 

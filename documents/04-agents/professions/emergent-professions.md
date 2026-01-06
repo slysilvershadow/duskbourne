@@ -1,9 +1,11 @@
 # Emergent Professions: Needs-Based Assignment & Settlement Gaps
 
 ## Purpose & Narrative Role
+
 Professions emerge dynamically from skills, resources, and gaps. No static trees; agents adapt.
 
 ## Core Concept
+
 Settlement scans needs; agents auto-assign if aptitude >0.5. Hysteresis timer: agents locked 3–7 days (scaled by resilience). AI rescan only on settlement events (>10% pop/resource change).
 
 ## Quantified Properties
@@ -37,4 +39,5 @@ Clan 20, no Healer → high-will agent fills gap
 Overpopulated Merchants → some switch to Criminal
 
 ## Player Experience Goals
+
 Emergent specialization, trade wars, alliances, and dynamic society.

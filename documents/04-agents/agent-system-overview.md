@@ -10,8 +10,8 @@ This document is a conceptual overview of how Genetics, Personality, and Behavio
 
 - **Example:**
 
-  * A dopamine-related allele may increase risk-taking tendencies.
-  * A stress-resilience gene may reduce panic reactions in dangerous situations.
+  - A dopamine-related allele may increase risk-taking tendencies.
+  - A stress-resilience gene may reduce panic reactions in dangerous situations.
 
 **Cross-links:**
 
@@ -26,8 +26,8 @@ This document is a conceptual overview of how Genetics, Personality, and Behavio
 
 - **Example:**
 
-  * An agent with **high curiosity** is more likely to explore new environments.
-  * An agent with **low patience** may abandon tasks early.
+  - An agent with **high curiosity** is more likely to explore new environments.
+  - An agent with **low patience** may abandon tasks early.
 
 **Cross-links:**
 
@@ -42,8 +42,8 @@ This document is a conceptual overview of how Genetics, Personality, and Behavio
 
 - **Example:**
 
-  * Strong leg muscles from Genetics → higher movement speed → faster exploration in Behavior.
-  * Height or reach traits → access to specific tasks or items.
+  - Strong leg muscles from Genetics → higher movement speed → faster exploration in Behavior.
+  - Height or reach traits → access to specific tasks or items.
 
 **Cross-links:**
 

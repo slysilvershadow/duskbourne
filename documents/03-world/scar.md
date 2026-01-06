@@ -69,33 +69,33 @@ Each value is rated on a **0–100 scale**, where 0 is unaffected and 100 is abs
 
 - **Environmental Stability (0–100):** How intact physical reality is.
 
-  * 0–20: Stable, normal world behavior
-  * 21–60: Noticeable anomalies
-  * 61–100: Reality-altering conditions
+  - 0–20: Stable, normal world behavior
+  - 21–60: Noticeable anomalies
+  - 61–100: Reality-altering conditions
 
 - **Biological Viability (0–100):** How capable the region is of supporting normal life.
 
-  * 0–30: Thriving ecosystem
-  * 31–70: Sparse or altered life
-  * 71–100: Near-total absence of life
+  - 0–30: Thriving ecosystem
+  - 31–70: Sparse or altered life
+  - 71–100: Near-total absence of life
 
 - **Structural Integrity (0–100):** How usable existing or new structures are.
 
-  * 0–30: Normal construction
-  * 31–70: Reinforcement required
-  * 71–100: Construction functionally impossible
+  - 0–30: Normal construction
+  - 31–70: Reinforcement required
+  - 71–100: Construction functionally impossible
 
 - **Cognitive Pressure (0–100):** Psychological or spiritual strain on characters.
 
-  * 0–30: No effect
-  * 31–60: Discomfort or unease
-  * 61–100: Dread, obsession, or madness
+  - 0–30: No effect
+  - 31–60: Discomfort or unease
+  - 61–100: Dread, obsession, or madness
 
 - **Cultural Taboo (0–100):** How strongly societies discourage interaction.
 
-  * 0–30: Known but tolerated
-  * 31–70: Avoided, stigmatized
-  * 71–100: Forbidden or erased
+  - 0–30: Known but tolerated
+  - 31–70: Avoided, stigmatized
+  - 71–100: Forbidden or erased
 
 These values define how every system interprets the region.
 
@@ -112,6 +112,7 @@ Environmental behavior is driven by Environmental Stability.
 Environmental presentation must scale with severity.
 
 **Agent Effects Formulas:**
+
 - Health decay rate += (100 - Biological_Viability) * 0.001 per tick
 - Stress decay rate += Cognitive_Pressure * 0.01 per tick
 - Skill success chance *= (1 - (Structural_Integrity / 100) * 0.5)
@@ -119,11 +120,13 @@ Environmental presentation must scale with severity.
 - Movement speed *= (1 - (Environmental_Stability / 100) * 0.2)
 
 **AI Behavior Thresholds:**
+
 - If Cognitive_Pressure > 60, avoid Scar (utility -0.5)
 - If Biological_Viability < 30, flee Scar (utility -1.0)
 - If Structural_Integrity < 50, reduce exploration (utility -0.3)
 
 **Player Interaction Thresholds:**
+
 - Scar entry warning at Environmental_Stability > 50
 - Action failure popup at Structural_Integrity < 70
 - Sanity damage at Cognitive_Pressure > 40 (sanity -= pressure * 0.05 per hour)

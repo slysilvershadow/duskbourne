@@ -46,6 +46,7 @@ The world generation system uses 14 distinct biomes with precise environmental p
 📖 **For authoritative biome definitions and parameters, see: [03-world/biomes.md](../03-world/biomes.md)**
 
 Biomes are placed using multi-variable evaluation of:
+
 - temperature
 - latitude
 - moisture
@@ -251,10 +252,10 @@ The game uses a **tick-based clock** driving:
 - seasons
 - celestial events:
 
-  * solstices
-  * eclipses
-  * moon phases
-  * meteor showers
+  - solstices
+  - eclipses
+  - moon phases
+  - meteor showers
 
 Weather includes:
 
@@ -304,15 +305,16 @@ The UI must feature:
 - debug overlays
 - world map showing:
 
-  * biomes
-  * elevation
-  * weather patterns
-  * migration routes
-  * events
+  - biomes
+  - elevation
+  - weather patterns
+  - migration routes
+  - events
 
 ---
 
 A full architecture specification, broken into modules, systems, and development phases.
+
 1. OVERVIEW
 
 Duskbourne Divine is a 2D top-down life survival simulation RPG built with a **Rust core engine** for performance-critical simulation, **Python scripting layer** for modding and high-level logic, and **TypeScript** for UI, editor tools, and development interfaces.
@@ -385,8 +387,9 @@ RON: Engine configuration (Rust-native, type-safe)
 
 Binary: Save files and asset bundles (performance-optimized)
 
-3. ARCHITECTURE
-3.1 Entity–Component–System (ECS)
+### ARCHITECTURE
+
+#### Entity–Component–System (ECS)
 
 Entities
 
@@ -831,7 +834,8 @@ spellcraft
 
 negotiation
 
-6. INVENTORY, ITEMS & CRAFTING
+### INVENTORY, ITEMS & CRAFTING
+
 Module M — Resource Categories
 
 26 categories total, including:
@@ -922,7 +926,8 @@ crystal caskets
 
 ice boxes
 
-7. WEATHER, PLANTS, ECOSYSTEMS, AND DISASTERS
+### WEATHER, PLANTS, ECOSYSTEMS, AND DISASTERS
+
 Module P — Weather Simulation
 
 Weather types:
@@ -1013,7 +1018,8 @@ mortality events
 
 social upheaval
 
-8. UI & VISUAL SYSTEMS
+### UI & VISUAL SYSTEMS
+
 Module S — Rendering
 
 Pixel sprites
@@ -1062,7 +1068,8 @@ disasters
 
 resource hotspots
 
-9. SIMULATION CLOCK
+### SIMULATION CLOCK
+
 Module V — Time & Celestial Events
 
 Tick-based clock controlling:
@@ -1089,7 +1096,8 @@ wildlife behavior
 
 weather patterns
 
-10. DEVELOPMENT PHASES
+### DEVELOPMENT PHASES
+
 Phase 1 — Foundations
 
 ECS framework
@@ -1167,3 +1175,11 @@ TypeScript editors
 Debug UI
 
 YAML validation tools
+
+## See Also
+
+- [Technical Design Doctrine](../02-technical/tdd.md) - Non-negotiable coding standards
+- [Style Guide](../02-technical/style-guide.md) - Coding conventions and best practices
+- [Project Structure](../02-technical/project-structure.md) - File organization and modules
+- [Specifications](../02-technical/specifications.md) - Performance targets and constraints
+- [Game Design Document](../01-project/design.md) - High-level system overview

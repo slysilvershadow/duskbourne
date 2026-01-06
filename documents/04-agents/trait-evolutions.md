@@ -11,12 +11,14 @@ This document provides a visual, quick-reference guide to trait evolutions in Du
 This guide uses emoji indicators and condensed formatting for quick lookup during development and testing. It complements the detailed trait system documentation in personality.md.
 
 **Use this document for:**
+
 - Quick visual reference of trait evolution paths
 - Development and debugging
 - Testing trait progression systems
 - Understanding trait polarity at a glance
 
 **For complete information, see personality.md:**
+
 - Trait strength values and ranges
 - Evolution probability formulas
 - Trait conflict resolution rules
@@ -47,6 +49,7 @@ This guide uses emoji indicators and condensed formatting for quick lookup durin
 - **Old Age**: Legacy Domain
 
 **Evolution Effects per Stage:**
+
 - **Baby**: Traits influence basic needs decay (e.g., Calm reduces stress buildup by 10%). No skill growth.
 - **Toddler**: Traits affect social behaviors (e.g., Social increases cooperation utility by 15%). Basic skill learning starts.
 - **Child**: Emotional traits modify morale/focus (e.g., Empathetic boosts social need satisfaction by 20%). Skill growth +10% for creative traits.

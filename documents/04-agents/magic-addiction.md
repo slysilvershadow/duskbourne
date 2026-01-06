@@ -1,9 +1,11 @@
 # Magic Addiction: Arcane Taint & Withdrawal Mechanics
 
 ## Purpose & Narrative Role
+
 Addiction ties mana to consequence: overuse scars the soul. Cultural variations (Velunari resist via rituals, Draveth embrace).
 
 ## Core Concept
+
 Arcane Taint 0–100; accrues per spell/potion, decays 0.5–2/day. Thresholds trigger debuffs; withdrawal if abstinent.
 
 ## Quantified Properties
@@ -41,4 +43,5 @@ Fireball +6 taint → at 55, dex debuff; skips day → withdrawal shakes
 Potion addict 85 → cravings drive to Scar, illusions spawn
 
 ## Player Experience Goals
+
 Power has price; addiction drives tragedy, betrayal, emergent narrative.

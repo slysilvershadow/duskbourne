@@ -3,6 +3,7 @@
 Needs drive agent motivation and behavior, with each having urgency curves and consequences. Arbitration follows a non-democratic hierarchy to resolve competing needs without compromise logic.
 
 ## Physical Needs
+
 - **Hunger** (Priority: 1, Decay: 0.05)
   - Urgency: Increases steadily, critical at 80%
   - Consequences: Reduced energy, health damage, weakened combat
@@ -44,6 +45,7 @@ Needs drive agent motivation and behavior, with each having urgency curves and c
   - Satisfaction: Healing, painkillers
 
 ## Emotional/Social Needs
+
 - **Morale** (Priority: 3, Decay: 0.01)
   - Urgency: Very slow decay, long-term effects
   - Consequences: Reduced motivation, depression
@@ -80,6 +82,7 @@ Needs drive agent motivation and behavior, with each having urgency curves and c
   - Satisfaction: Hobbies, entertainment, positive experiences
 
 ## Mystical Needs
+
 - **mana** (Priority: 2, Decay: N/A)
   - Urgency: Consumed by spells, regenerates with rest
   - Consequences: Inability to cast magic, magical backlash

@@ -2,7 +2,7 @@
 
 This document outlines the phased implementation plan for Duskbourne Divine, emphasizing a simulation-first philosophy to ensure emergent behavior and scientific grounding. Systems are ordered to enforce dependency hierarchies and prevent circular conflicts.
 
-### Minimum Viable Simulation Loop (MVSL)
+## Minimum Viable Simulation Loop (MVSL)
 
 Time → Need Decay → Action Selection → World Change → Memory → Death. This loop is the foundation; all other systems depend on its success.
 

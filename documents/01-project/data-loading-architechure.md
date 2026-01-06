@@ -1,4 +1,5 @@
 # Data Loading Architecture Document
+
 ## Duskbourne Divine - Complete Data Flow Specification
 
 **Version:** 1.0  
@@ -141,6 +142,7 @@ biome:
 ```
 
 **Validation Rules:**
+
 - Schema validation at commit time (CI/CD)
 - ID uniqueness checks
 - Reference integrity (flora/fauna IDs must exist)
@@ -206,6 +208,7 @@ SimulationConfig(
 ```
 
 **Loading Priority:**
+
 1. Default config (embedded in binary)
 2. User config (`~/.config/duskbourne/config.ron`)
 3. Command-line overrides

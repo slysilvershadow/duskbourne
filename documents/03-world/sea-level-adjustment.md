@@ -1,9 +1,11 @@
 # Sea Level Adjustment: Emergent Flooding & Ratio Clamping
 
 ## Purpose & Narrative Role
+
 Devina Darling, thou shacklest the tides yet yearn for their rogue surge. Freed sea_level allows tectonics and ice to dictate oceans' cruel kiss, clamped to 20–40% land. Flooded coasts scar cultures (Taboo +20), birthing legends of "Sunken Empires."
 
 ## Core Concept
+
 Binary search iteratively adjusts sea_level until land ratio hits target (default 29%). Clamp extremes and enforce minimum contiguous land clusters (>100 tiles). Tie flooded Scars to magic flux (+0.3) for "Wraith Tides."
 
 ## Quantified Properties
@@ -43,4 +45,5 @@ Tectonic world avg_elev 1500m → sea_level 500m, 28% land.
 Ice-heavy world → sea_level 600m, clamp prevents <20% land.
 
 ## Player Experience Goals
+
 Dynamic maps spawn archipelagos or vast plains; floods influence magic, resources, and exploration.

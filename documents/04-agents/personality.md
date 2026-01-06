@@ -7,6 +7,7 @@ The personality traits system creates deep, evolving characters whose personalit
 ## Life Stages and Trait Domains
 
 ### Baby (Temperament Domain)
+
 - **Calm**: Even-tempered, rarely upset, handles stress well
 - **Anxious**: Easily frightened, needs reassurance, sensitive to changes
 - **Aggressive**: Quick to anger, dominant, challenges authority
@@ -14,6 +15,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Shy**: Withdrawn, prefers familiar settings, slow to warm up
 
 ### Toddler (Interaction Domain)
+
 - **Social**: Enjoys company, makes friends easily, cooperative
 - **Solitary**: Prefers alone time, independent, self-reliant
 - **Dominant**: Takes charge, bossy, expects obedience
@@ -21,6 +23,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Playful**: Fun-loving, imaginative, brings joy to others
 
 ### Child (Emotion Domain)
+
 - **Empathetic**: Feels others' emotions, caring, compassionate
 - **Stoic**: Hides emotions, logical, unemotional
 - **Dramatic**: Exaggerates feelings, attention-seeking, theatrical
@@ -28,6 +31,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Pessimistic**: Negative view, cynical, discouraging
 
 ### Tween (Cognition Domain)
+
 - **Analytical**: Logical thinking, problem-solving, detail-oriented
 - **Creative**: Imaginative, artistic, unconventional
 - **Practical**: Realistic, hands-on, efficient
@@ -35,6 +39,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Focused**: Concentrated, disciplined, goal-oriented
 
 ### Teen (Socialization Domain)
+
 - **Popular**: Well-liked, charismatic, social butterfly
 - **Outcast**: Isolated, misunderstood, rebellious
 - **Loyal**: Faithful to friends, trustworthy, dependable
@@ -42,6 +47,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Mediator**: Peacemaker, diplomatic, resolves conflicts
 
 ### Young Adult (Identity Domain)
+
 - **Confident**: Self-assured, ambitious, takes risks
 - **Insecure**: Self-doubting, hesitant, seeks approval
 - **Independent**: Self-sufficient, autonomous, free-spirited
@@ -49,6 +55,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Adaptive**: Flexible, versatile, adjusts to situations
 
 ### Adult (Purpose Domain)
+
 - **Ambitious**: Driven, career-focused, achievement-oriented
 - **Content**: Satisfied with life, balanced, appreciative
 - **Altruistic**: Selfless, helpful, community-minded
@@ -56,6 +63,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Spiritual**: Meaning-seeking, philosophical, contemplative
 
 ### Middle Age (Morals Domain)
+
 - **Ethical**: Principled, honest, integrity-driven
 - **Pragmatic**: Results-oriented, flexible morals, expedient
 - **Traditional**: Values customs, conservative, respectful of authority
@@ -63,6 +71,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Cynical**: Distrusts institutions, skeptical, disillusioned
 
 ### Elder (Perspective Domain)
+
 - **Wise**: Learned from experience, insightful, mentoring
 - **Bitter**: Resentful of past, critical, complaining
 - **Nostalgic**: Longs for past, sentimental, story-telling
@@ -70,6 +79,7 @@ The personality traits system creates deep, evolving characters whose personalit
 - **Detached**: Emotionally distant, objective, philosophical
 
 ### Old Age (Legacy Domain)
+
 - **Proud**: Accomplished, boastful, legacy-conscious
 - **Regretful**: Wishes for different choices, remorseful, advising
 - **Generous**: Giving, charitable, invests in others
@@ -174,6 +184,7 @@ TRAIT_EVOLUTION_MAP = {
 ### Specific Trait Progressions
 
 **Temperament → Emotional**
+
 - **Easy-going** → Cheerful (Positive), Calm (Neutral), Indifferent (Negative)
 - **Adaptable** → Hopeful (Positive), Balanced (Neutral), Anxious (Negative)
 - **Content** → Joyful (Positive), Realistic (Neutral), Complacent (Negative)
@@ -191,6 +202,7 @@ TRAIT_EVOLUTION_MAP = {
 - **Overactive** → Joyful (Positive), Sensitive (Neutral), Impulsive (Negative)
 
 **Socialization → Interaction**
+
 - **Sociable** → Cooperative (Positive), Adaptable (Neutral), Manipulative (Negative)
 - **Playful** → Supportive (Positive), Neutral (Neutral), Aloof (Negative)
 - **Affectionate** → Empathetic (Positive), Reserved (Neutral), Clingy (Negative)
@@ -208,6 +220,7 @@ TRAIT_EVOLUTION_MAP = {
 - **Impulsive** → Generous (Positive), Neutral (Neutral), Dismissive (Negative)
 
 **Cognition → Ambition**
+
 - **Curious** → Innovative (Positive), Adaptable (Neutral), Indecisive (Negative)
 - **Diligent** → Goal-oriented (Positive), Specialized (Neutral), Workaholic (Negative)
 - **Creative** → Innovative (Positive), Flexible (Neutral), Unmotivated (Negative)
@@ -225,6 +238,7 @@ TRAIT_EVOLUTION_MAP = {
 - **Disinterested** → Dedicated (Positive), Adaptable (Neutral), Unmotivated (Negative)
 
 **Identity → Morals**
+
 - **Confident** → Resilient (Positive), Balanced (Neutral), Selfish (Negative)
 - **Principled** → Honest (Positive), Traditional (Neutral), Judgmental (Negative)
 - **Open-minded** → Compassionate (Positive), Individualistic (Neutral), Cynical (Negative)
@@ -242,30 +256,37 @@ TRAIT_EVOLUTION_MAP = {
 - **Doubtful** → Honest (Positive), Balanced (Neutral), Cynical (Negative)
 
 **Ambition → Legacy**
+
 - **Ambitious** → Visionary (Positive), Practical (Neutral), Controlling (Negative)
 - **Dedicated** → Mentoring (Positive), Reflective (Neutral), Resentful (Negative)
 
 ## Trait Mechanics
 
 ### Trait Strength
+
 Each trait has a strength value from 1-10:
+
 - **1-3**: Weak influence, easily overridden
 - **4-6**: Moderate influence, situational expression
 - **7-10**: Strong influence, dominant personality aspect
 
 ### Trait Interactions
+
 Traits can reinforce or conflict:
+
 - **Synergistic**: Creative + Playful = Imaginative problem-solving
 - **Conflicting**: Ambitious + Altruistic = Internal struggle
 - **Neutral**: Independent + Analytical = Logical self-reliance
 
 ### Trait Development
+
 - **Life Events**: Major experiences can strengthen or weaken traits
 - **Relationships**: Interactions with others influence trait expression
 - **Age Progression**: Natural maturation shifts trait balances
 - **Cultural Influence**: Society shapes which traits are valued
 
 ### Trait Conflicts and Resolution
+
 Overlapping traits can conflict, requiring resolution for behavior consistency.
 
 - **Ambitious vs. Content**: High ambition increases motivation decay rate; content reduces it. Resolution: Average motivation level.

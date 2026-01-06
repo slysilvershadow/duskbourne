@@ -10,6 +10,7 @@ DNA is composed of alleles that define specific physical traits.
 DNA influences appearance and base stats, and base personality.
 
 **DNA Alleles**:
+
 - Sex
 - Height
 - Hair Color

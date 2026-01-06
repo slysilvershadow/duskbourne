@@ -1,4 +1,5 @@
 # README.md
+
 # 🗺️ Duskbourne Divine — The Archive Map
 
 Welcome, Traveler.
@@ -11,11 +12,11 @@ You stand at the entrance to the **Duskbourne Divine** documentation. This archi
 
 If you are new here, follow this path to understand the world:
 
-1.  **The Soul**: Start with [Marketing](01-project/marketing.md) and [About](01-project/about.md) to feel the emotional hook.
-2.  **The Blueprint**: Read the [Design](01-project/design.md) (complete GDD) or [GDD](01-project/gdd.md) (executive summary) to understand the game mechanics.
-3.  **The Law**: Study the [TDD](02-technical/tdd.md) to learn the non-negotiable coding standards.
-4.  **The World**: Dive into [World Specs](03-world/ world-sim-specs.md) and [Geology](03-world/geology.md).
-5.  **The Life**: Explore [Genetics](04-agents/genetics.md) and [Personality](04-agents/personality.md).
+1. **The Soul**: Start with [Marketing](01-project/marketing.md) and [About](01-project/about.md) to feel the emotional hook.
+2. **The Blueprint**: Read the [Design](01-project/design.md) (complete GDD) or [GDD](01-project/gdd.md) (executive summary) to understand the game mechanics.
+3. **The Law**: Study the [TDD](02-technical/tdd.md) to learn the non-negotiable coding standards.
+4. **The World**: Dive into [World Specs](03-world/world-sim-specs.md) and [Geology](03-world/geology.md).
+5. **The Life**: Explore [Genetics](04-agents/genetics.md) and [Personality](04-agents/personality.md).
 
 ---
 
@@ -38,8 +39,8 @@ duskbourne/
         │   ├── [architecture.md](02-technical/architecture.md): The Codebase Map. ECS organization, data flow, and modules.
         │   ├── [specifications.md](02-technical/specifications.md): Technical constraints, performance targets (FPS), and data structures.
         │   ├── [tdd.md](02-technical/tdd.md): **CRITICAL**. The Technical Design Doctrine. Non-negotiable laws of the code.
-        │   ├── [style_guide.md](01-project/style_guide.md): The style guide for this project.
-        │   └── [project_structure.md](01-project/project_structure.md): Complete file structure plan for the project.
+        │   ├── [style-guide.md](02-technical/style-guide.md): The style guide for this project.
+        │   └── [project-structure.md](02-technical/project-structure.md): Complete file structure plan for the project.
         ├── 03-world/
         │   ├── [biomes.md](03-world/biomes.md): Environmental classifications (Temp/Moisture maps).
         │   ├── [cycles.md](03-world/cycles.md): Time, moons, seasons, and celestial events.
@@ -53,7 +54,7 @@ duskbourne/
         │   ├── [behavior.md](04-agents/behavior.md): The AI Brain. Behavior trees, utility AI, and decision logic.
         │   ├── [clans.md](04-agents/clans.md): Clan systems and social structures.
         │   ├── [genetics.md](04-agents/genetics.md): DNA, alleles, inheritance, and physical appearance.
-    │   ├── [genetic-traits.md](04-agents/genetic-traits.md): An agents  starting point.
+    │   ├── [genetic-traits.md](04-agents/genetic-traits.md): An agent's starting point.
         │   ├── [personality.md](04-agents/personality.md): The psychological layer. Traits, evolution, and soul formation.
         │   ├── [trait_evolutions.md](04-agents/trait_evolutions.md): Evolution of agent traits over time.
         │   └── professions/
@@ -99,15 +100,17 @@ duskbourne/
 ## 🛠️ Maintenance & Contribution
 
 ### Adding New Documents
-1.  **Categorize**: Place the file in the most relevant numbered directory.
-2.  **Naming**: Use `lowercase-with-dashes.md`.
-3.  **Link**: Update this README to include the new file in the inventory.
-4.  **Verify**: Ensure all internal links use relative paths (e.g., `../03-world/world.md`).
+
+1. **Categorize**: Place the file in the most relevant numbered directory.
+2. **Naming**: Use `lowercase-with-dashes.md`.
+3. **Link**: Update this README to include the new file in the inventory.
+4. **Verify**: Ensure all internal links use relative paths (e.g., `../03-world/world.md`).
 
 ### Versioning
--   Documentation uses Semantic Versioning (Major.Minor).
--   Major updates (folder structure changes) require a reorganization plan.
--   Minor updates (content edits) should be committed with clear messages.
+
+- Documentation uses Semantic Versioning (Major.Minor).
+- Major updates (folder structure changes) require a reorganization plan.
+- Minor updates (content edits) should be committed with clear messages.
 
 *Documentation Last Updated: 2026-01-03*
 

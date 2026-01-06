@@ -8,7 +8,8 @@ Duskbourne Divine is a 2D top-down life survival simulation RPG that blends proc
 
 This document outlines all major foundational systems: world generation, biomes, agents, genetics, crafting, needs, weather, AI logic, and the player-facing visual/UI framework.
 
-## World Generation & Biomes
+## World Generation
+
 2.1 Geological Simulation
 
 World creation begins at the planet’s bones:
@@ -46,6 +47,7 @@ Biomes emerge from combinations of temperature, moisture, latitude, and elevatio
 📖 **For technical implementation details, see: [02-technical/architecture.md](../02-technical/architecture.md)**
 
 Examples include:
+
 - **Boreal Forest**: Cold climate forests with moderate moisture
 - **Rainforest**: Hot, humid tropical forests
 - **Tundra**: Arctic/alpine environments with minimal vegetation
@@ -63,8 +65,9 @@ Examples include:
 
 Each biome contains unique flora, fauna, minerals, and resources appropriate to its environmental conditions.
 
-3. Agents & Genetics
-3.1 Agent Design
+## Agents
+
+### Agent Design
 
 Agents are human–animal hybrids with:
 
@@ -80,7 +83,7 @@ Realistic line-of-sight influenced by lighting, weather, obstacles.
 
 Dynamic hearing based on movement, terrain, and agent stats.
 
-3.3 Physical Needs
+### Physical Needs
 
 Each need has urgency curves, decay rates, thresholds, and consequences:
 
@@ -102,7 +105,7 @@ Mana
 
 Temperature regulation
 
-3.4 Emotional & Cognitive Needs
+### Emotional & Cognitive Needs
 
 Morale
 
@@ -120,7 +123,7 @@ Social Fulfillment
 
 These shape mood states such as calm, inspired, anxious, or agitated.
 
-3.5 Relationships & Social Life
+### Relationships & Social Life
 
 Agents can form:
 
@@ -142,7 +145,7 @@ Each life stage influences personality development:
 
 Temperament → Interaction → Emotion → Cognition → Socialization → Identity → Purpose → Morals → Perspective → Legacy
 
-3.7 Stats & Skills
+### Stats & Skills
 
 Core Stats:
 Stamina, Strength, Dexterity, Perception, Willpower, Charisma, Resilience, Vitality.
@@ -155,8 +158,9 @@ Farming, Foraging, Hunting, Combat, Crafting, Alchemy, Healing, Negotiation, Eng
 
 Skills level through practice, instruction, and failures.
 
-4. Resources & Crafting
-4.1 Resource Categories
+## Resources & Crafting
+
+### Resource Categories
 
 26 categories, including:
 
@@ -200,7 +204,7 @@ Clay + Charcoal → Alchemical Vessel
 
 Metal Frame + Oil → Lantern
 
-4.3 Containers & Storage
+#### Containers & Storage
 
 Each storage type has durability, capacity, and environmental strengths/weaknesses:
 
@@ -218,8 +222,9 @@ Crystal Caskets (magical, fragile)
 
 Ice Boxes (region-dependent cooling)
 
-5. Environment, Weather & Disasters
-5.1 Dynamic Weather
+### Environment, Weather & Disasters
+
+#### Dynamic Weather
 
 Weather updates in real time:
 
@@ -243,7 +248,7 @@ Movement speed
 
 Agent health risks (hypothermia, heatstroke)
 
-5.2 Flora & Fauna Ecology
+#### Flora & Fauna Ecology
 
 Plants undergo:
 
@@ -259,7 +264,7 @@ Decay into compost
 
 Animals follow ecological niches and react to climate, food chains, and territorial behavior.
 
-5.3 Natural Disasters
+#### Natural Disasters
 
 Triggered by environmental conditions:
 
@@ -277,8 +282,9 @@ Famines
 
 Disasters reshape landscapes and spark emergent narrative events.
 
-6. AI Systems & Simulation Logic
-6.1 Decision Framework
+### AI Systems & Simulation Logic
+
+#### Decision Framework
 
 GoalManager: Determines agent priorities based on needs, emotions, environment.
 
@@ -298,13 +304,14 @@ Weather cycles
 
 Celestial events (eclipses, solstices, moon phases)
 
-6.3 Emergent Gameplay
+#### Emergent Gameplay
 
 Agents do not follow scripts—they adapt.
 They teach, fail, learn, form relationships, explore, migrate, settle, argue, fall in love, make mistakes, and survive.
 
-7. Visuals, Art & User Interface
-7.1 Agent Visuals
+### Visuals, Art & User Interface
+
+#### Agent Visuals
 
 Layered sprites reflect:
 
@@ -316,7 +323,7 @@ Clothing/gear
 
 Emotional states
 
-7.2 World Map
+#### World Map
 
 The map displays:
 
@@ -332,7 +339,7 @@ Migration paths
 
 Major events
 
-7.3 UI Elements
+#### UI Elements
 
 Radial menus
 
@@ -344,9 +351,17 @@ Skill & stat displays
 
 Debug overlays (for development)
 
-8. Conclusion
+### Conclusion
 
 Duskbourne Divine is a rich, meticulously structured simulation world where geology, ecology, magic, and psychology intertwine. Every system feeds into every other system, forming a unified ecosystem capable of surprising the player through emergent behavior. It is a game of survival, creation, curiosity, and consequence—an intricate stage upon which countless stories can unfold.
+
+## See Also
+
+- [Technical Architecture](../02-technical/architecture.md) - Implementation details and system integration
+- [World Generation](../03-world/world.md) - Detailed procedural world creation
+- [Agent Systems](../04-agents/) - AI, genetics, and personality
+- [Mechanics](../05-mechanics/) - Needs, actions, skills, and stats
+- [Resources](../06-resources/) - Crafting, items, and resource management
 
 ## Master Cross-System Reference
 
@@ -363,6 +378,7 @@ This table links core systems for developer reference. See individual docs for d
 | Social | Speak, Trade | Negotiation | Loyal, Mediator | Social | Toddler+ (interaction) | Coastal (trade) | — | Pressure >60: isolation |
 
 **Key Links:**
+
 - Traits influence behavior utility (e.g., Aggressive +0.2 Combat).
 - Life stages unlock trait domains and modify need decay.
 - Biomes provide resources affecting needs.

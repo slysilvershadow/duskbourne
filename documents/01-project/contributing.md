@@ -51,6 +51,8 @@ Tooling and data-pipeline developers (Python/TypeScript)
 
 Rust systems programmers (ECS, performance optimization)
 
+Documentation maintainers (Markdown, cross-references, style consistency)
+
 ## Contribution Guidelines
 
 - Keep systems modular and loosely coupled
@@ -60,8 +62,6 @@ Rust systems programmers (ECS, performance optimization)
 - Avoid premature feature creep
 
 Project Structure (High-Level)
-
-
 
 Development Philosophy
 

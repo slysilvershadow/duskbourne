@@ -9,9 +9,11 @@
 ## Quick Overview
 
 ### High Concept
+
 A living world simulation where autonomous agents with needs, emotions, and memories create emergent narratives through their interactions with a scientifically-grounded procedural environment.
 
 ### Core Gameplay Loop
+
 1. Observe agents, environment, and needs
 2. Allocate labor, resources, and priorities
 3. Craft tools, shelter, and infrastructure
@@ -24,6 +26,7 @@ A living world simulation where autonomous agents with needs, emotions, and memo
 ## Key Systems (Summary)
 
 ### World Generation
+
 - **Tectonic simulation** → Climate modeling → Biome placement
 - 14 distinct biomes across 6 groups
 - Vertical world layers (surface to mantle)
@@ -32,6 +35,7 @@ A living world simulation where autonomous agents with needs, emotions, and memo
 📖 **Details:** [design.md](./design.md#world-generation), [03-world/](../03-world/)
 
 ### Agents & Life
+
 - **DNA-driven appearance** (not personality)
 - **10 life stages** with evolving personality domains
 - Physical & emotional needs drive behavior
@@ -40,6 +44,7 @@ A living world simulation where autonomous agents with needs, emotions, and memo
 📖 **Details:** [design.md](./design.md#agents), [04-agents/](../04-agents/)
 
 ### Skills & Stats
+
 - **8 core stats**: Stamina, Strength, Dexterity, Perception, Willpower, Charisma, Resilience, Vitality
 - **20+ skills** that improve through practice, teaching, and observation
 - Skill-based crafting quality
@@ -47,6 +52,7 @@ A living world simulation where autonomous agents with needs, emotions, and memo
 📖 **Details:** [05-mechanics/](../05-mechanics/)
 
 ### Crafting & Resources
+
 - **Data-driven recipes** with substitutions and experimentation
 - 26 resource categories
 - Quality factors and discovery mechanics
@@ -55,6 +61,7 @@ A living world simulation where autonomous agents with needs, emotions, and memo
 📖 **Details:** [06-resources/](../06-resources/)
 
 ### Time & Environment
+
 - **300-day year** with dual moons and 8 seasons
 - Dynamic weather systems
 - Natural disasters and ecological shifts
@@ -69,6 +76,7 @@ A living world simulation where autonomous agents with needs, emotions, and memo
 > **"Stories are not written. They emerge."**
 
 Duskbourne Divine prioritizes:
+
 - ✨ **Emergent gameplay** over scripted events
 - 🧬 **Simulation depth** over immediate spectacle
 - ⏳ **Long-term consequences** over short-term rewards
@@ -77,6 +85,7 @@ Duskbourne Divine prioritizes:
 **The player is a catalyst, not an author.**
 
 Narratives arise from:
+
 - Environmental pressure
 - Social dynamics
 - Resource scarcity

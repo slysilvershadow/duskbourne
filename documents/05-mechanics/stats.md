@@ -7,6 +7,7 @@ Stats represent the fundamental abilities of a character. They define limits, po
 ## Core Stats
 
 ### Physical Stats
+
 - **Stamina**: Physical endurance and energy pool
   - Affects: Fatigue resistance, carrying capacity, sustained activities
   - Decay Rate: 0.04 (moderate)
@@ -23,6 +24,7 @@ Stats represent the fundamental abilities of a character. They define limits, po
   - Skills: Tailoring, stealth, alchemy
 
 ### Mental Stats
+
 - **Perception**: Awareness and sensory acuity
   - Affects: Detection range, investigation, tracking
   - Decay Rate: N/A (trained through use)
@@ -39,6 +41,7 @@ Stats represent the fundamental abilities of a character. They define limits, po
   - Skills: Negotiation, performance, communication
 
 ## Derived Stats
+
 - **Health**: Overall vitality (calculated from stamina + strength + willpower)
 - **Mana**: Magical energy pool (calculated from willpower + perception)
 - **Endurance**: Fatigue resistance (stamina + strength)
@@ -50,6 +53,7 @@ Stats represent the fundamental abilities of a character. They define limits, po
 ## Stats Quick Reference
 
 ### Core
+
 | Stat       | Effect Summary                                                        |
 | ---------- | --------------------------------------------------------------------- |
 | Stamina    | Physical endurance; energy pool, fatigue, resistance to hunger/thirst |
@@ -60,6 +64,7 @@ Stats represent the fundamental abilities of a character. They define limits, po
 | Charisma   | Social influence; persuasion, morale, trade outcomes                  |
 
 ### Derived
+
 | Derived    | Formula / Source       | Effect                                |
 | ---------- | ---------------------- | ------------------------------------- |
 | Endurance  | Stamina + Strength     | Resilience to fatigue & damage        |

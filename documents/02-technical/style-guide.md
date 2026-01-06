@@ -81,12 +81,14 @@ documents/
 ### Rust (Core Engine)
 
 **Code Style**:
+
 - Follow the official [Rust Style Guide](https://doc.rust-lang.org/1.0.0/style/style/index.html)
 - Use `rustfmt` for automatic formatting
 - Maximum line length: 100 characters
 - Use 4 spaces for indentation
 
 **Naming Conventions**:
+
 ```rust
 // Structs and Enums
 struct BiomeDefinition { ... }
@@ -106,6 +108,7 @@ const GRAVITY_ACCELERATION: f32 = 9.81;
 ```
 
 **Documentation**:
+
 ```rust
 /// Calculates the temperature for a given biome based on latitude and elevation.
 ///
@@ -125,6 +128,7 @@ fn calculate_biome_temperature(latitude: f32, elevation: f32) -> f32 { ... }
 ```
 
 **Error Handling**:
+
 - Use `Result<T, E>` for recoverable errors
 - Use `panic!` only for programming errors
 - Define custom error types for domain-specific errors
@@ -132,12 +136,14 @@ fn calculate_biome_temperature(latitude: f32, elevation: f32) -> f32 { ... }
 ### Python (Scripting & AI)
 
 **Code Style**:
+
 - Follow [PEP 8](https://pep8.org/) standards
 - Use `black` for automatic formatting
 - Maximum line length: 88 characters (Black default)
 - Use 4 spaces for indentation
 
 **Naming Conventions**:
+
 ```python
 # Classes
 class AgentBehavior:
@@ -157,6 +163,7 @@ GRAVITY_ACCELERATION = 9.81
 ```
 
 **Documentation**:
+
 ```python
 def calculate_pathfinding_cost(current_node: Node, target_node: Node) -> float:
     """Calculate the cost of moving from current to target node.
@@ -178,6 +185,7 @@ def calculate_pathfinding_cost(current_node: Node, target_node: Node) -> float:
 ```
 
 **Type Hints**:
+
 - Use type hints for all function parameters and return values
 - Use `typing` module for complex types
 - Enable strict mypy checking
@@ -185,12 +193,14 @@ def calculate_pathfinding_cost(current_node: Node, target_node: Node) -> float:
 ### TypeScript (UI & Tools)
 
 **Code Style**:
+
 - Follow [TypeScript Style Guide](https://github.com/microsoft/TypeScript/wiki/Coding-guidelines)
 - Use `prettier` for automatic formatting
 - Maximum line length: 100 characters
 - Use 2 spaces for indentation
 
 **Naming Conventions**:
+
 ```typescript
 // Interfaces and Types
 interface BiomeDefinition {
@@ -218,6 +228,7 @@ const GRAVITY_ACCELERATION = 9.81;
 ```
 
 **Documentation**:
+
 ```typescript
 /**
  * Calculates biome temperature based on latitude and elevation
@@ -236,6 +247,7 @@ function calculateBiomeTemperature(latitude: number, elevation: number): number 
 ```
 
 **React Components** (if used):
+
 ```typescript
 interface Props {
   agent: Agent;
@@ -255,6 +267,7 @@ const AgentCard: React.FC<Props> = ({ agent, onSelect }) => {
 ### YAML (Configuration & Content)
 
 **Structure**:
+
 ```yaml
 # Biome definition
 biome:
@@ -272,6 +285,7 @@ biome:
 ```
 
 **Guidelines**:
+
 - Use consistent indentation (2 spaces)
 - Add comments for complex structures
 - Use snake_case for keys
@@ -280,6 +294,7 @@ biome:
 ### RON (Engine Configuration)
 
 **Structure**:
+
 ```ron
 SimulationConfig(
     version: 1,
@@ -294,6 +309,7 @@ SimulationConfig(
 ```
 
 **Guidelines**:
+
 - Use PascalCase for struct names
 - Use snake_case for field names
 - Include version fields for compatibility checking
@@ -305,6 +321,7 @@ SimulationConfig(
 ### Code Comments
 
 **Rust**:
+
 ```rust
 // Single line comment
 
@@ -319,6 +336,7 @@ SimulationConfig(
 ```
 
 **Python**:
+
 ```python
 # Single line comment
 
@@ -333,6 +351,7 @@ for modules, classes, functions
 ```
 
 **TypeScript**:
+
 ```typescript
 // Single line comment
 
@@ -383,6 +402,7 @@ type(scope): description
 ```
 
 Types:
+
 - `feat`: New feature
 - `fix`: Bug fix
 - `docs`: Documentation
@@ -392,6 +412,7 @@ Types:
 - `chore`: Maintenance
 
 Examples:
+
 ```
 feat(world): add tectonic plate simulation
 fix(ai): resolve pathfinding deadlock
@@ -424,6 +445,7 @@ duskbourne/
 ### Module Organization
 
 **Rust Modules**:
+
 ```rust
 // lib.rs or main.rs
 pub mod core {
@@ -438,6 +460,7 @@ pub mod world {
 ```
 
 **Python Modules**:
+
 ```
 src/
 ├── __init__.py
@@ -454,6 +477,7 @@ src/
 ### Import Organization
 
 **Rust**:
+
 ```rust
 // Standard library imports
 use std::collections::HashMap;
@@ -468,6 +492,7 @@ use crate::world::biomes::BiomeType;
 ```
 
 **Python**:
+
 ```python
 # Standard library
 import os
@@ -484,6 +509,7 @@ from .world.biomes import BiomeType
 ```
 
 **TypeScript**:
+
 ```typescript
 // Standard library / runtime
 import { readFileSync } from 'fs';
@@ -533,6 +559,7 @@ release/v1.0.0
 ### Testing
 
 **Rust**: Use built-in testing framework
+
 ```rust
 #[cfg(test)]
 mod tests {
@@ -547,6 +574,7 @@ mod tests {
 ```
 
 **Python**: Use pytest
+
 ```python
 import pytest
 from src.world.biomes import calculate_biome_temperature
@@ -562,6 +590,7 @@ def test_biome_temperature_edge_cases():
 ```
 
 **TypeScript**: Use Jest
+
 ```typescript
 import { calculateBiomeTemperature } from './biomes';
 
@@ -588,11 +617,13 @@ describe('calculateBiomeTemperature', () => {
 ### Linting and Formatting
 
 **Tools**:
+
 - Rust: `rustfmt` + `clippy`
 - Python: `black` + `flake8` + `mypy`
 - TypeScript: `prettier` + `eslint`
 
 **CI Integration**:
+
 - Run linters on every PR
 - Fail builds on style violations
 - Auto-fix formatting where possible

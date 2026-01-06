@@ -5,26 +5,31 @@ Actions are specific activities agents can perform, requiring stat checks and sk
 ## Movement Actions
 
 ### Walking (Stamina: 0.3, Dexterity: 0.2)
+
 - **Description**: Normal ground movement
 - **Requirements**: Clear terrain, adequate energy
 - **Effects**: Moderate speed, low energy cost
 
 ### Running (Stamina: 0.6, Dexterity: 0.4)
+
 - **Description**: Fast movement with energy cost
 - **Requirements**: Good fitness, open terrain
 - **Effects**: High speed, significant energy drain
 
 ### Jumping (Strength: 0.4, Dexterity: 0.6)
+
 - **Description**: Vertical or horizontal leaps
 - **Requirements**: Adequate strength, coordination
 - **Effects**: Cross obstacles, reach high places
 
 ### Climbing (Strength: 0.5, Dexterity: 0.5)
+
 - **Description**: Vertical surface ascension
 - **Requirements**: Hand/foot holds, upper body strength
 - **Effects**: Access elevated areas, slow movement
 
 ### Crouching (Dexterity: 0.6, Stealth: 0.4)
+
 - **Description**: Low-profile movement
 - **Requirements**: Stealth skill, appropriate terrain
 - **Effects**: Reduced visibility, slower movement
@@ -32,26 +37,31 @@ Actions are specific activities agents can perform, requiring stat checks and sk
 ## Interaction Actions
 
 ### Inspecting (Perception: 0.7, Intelligence: 0.3)
+
 - **Description**: Examining objects or areas closely
 - **Requirements**: Adequate light, time available
 - **Effects**: Discover details, hidden items, clues
 
 ### Picking Up (Dexterity: 0.6, Strength: 0.4)
+
 - **Description**: Collecting items from ground or surfaces
 - **Requirements**: Item accessibility, carrying capacity
 - **Effects**: Add to inventory, item acquisition
 
 ### Using (Dexterity: 0.5, Intelligence: 0.5)
+
 - **Description**: Operating tools or objects
 - **Requirements**: Understanding of function, appropriate tool
 - **Effects**: Tool effects, item activation
 
 ### Speaking (Charisma: 0.7, Intelligence: 0.3)
+
 - **Description**: Verbal communication
 - **Requirements**: Language compatibility, social context
 - **Effects**: Information exchange, relationship changes
 
 ### Trading (Charisma: 0.6, Perception: 0.4)
+
 - **Description**: Bartering goods or services
 - **Requirements**: Items to trade, willing participants
 - **Effects**: Item exchange, relationship modification
@@ -59,21 +69,25 @@ Actions are specific activities agents can perform, requiring stat checks and sk
 ## Combat Actions
 
 ### Attacking (Strength: 0.5, Dexterity: 0.5)
+
 - **Description**: Offensive strikes with weapons
 - **Requirements**: Weapon equipped, target in range
 - **Effects**: Damage dealt, combat engagement
 
 ### Defending (Strength: 0.5, Willpower: 0.5)
+
 - **Description**: Protective stances and blocks
 - **Requirements**: Appropriate weapon/shield, combat awareness
 - **Effects**: Damage reduction, counter opportunities
 
 ### Dodging (Dexterity: 0.6, Perception: 0.4)
+
 - **Description**: Evasive movement to avoid attacks
 - **Requirements**: Space to maneuver, quick reflexes
 - **Effects**: Attack avoidance, positioning changes
 
 ### Special Ability (Varies by skill)
+
 - **Description**: Unique combat techniques
 - **Requirements**: Skill proficiency, appropriate situation
 - **Effects**: Enhanced combat effects, tactical advantages
@@ -81,16 +95,19 @@ Actions are specific activities agents can perform, requiring stat checks and sk
 ## Crafting Actions
 
 ### Gathering (Stamina: 0.4, Perception: 0.3)
+
 - **Description**: Collecting raw materials
 - **Requirements**: Resource availability, appropriate tools
 - **Effects**: Material acquisition, resource depletion
 
 ### Processing (Dexterity: 0.5, Intelligence: 0.3)
+
 - **Description**: Converting raw materials
 - **Requirements**: Crafting station, recipe knowledge
 - **Effects**: Material transformation, item creation
 
 ### Building (Strength: 0.4, Dexterity: 0.4)
+
 - **Description**: Constructing structures or items
 - **Requirements**: Materials
 

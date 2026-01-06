@@ -10,13 +10,11 @@ Wood → (Crafting Table) → Plank
 
 Plank + Cloth → Shelter
 
-
 2. Herb → Potion
 
 Herb + Water → (Foraged or Grown) → Healing Herb
 
 Healing Herb + Water + Glass Phial → (Cauldron/Altar) → Healing Potion
-
 
 3. Fruit → Wine
 
@@ -24,14 +22,11 @@ Fruit + Water → (Press) → Juice
 
 Juice + Fermenting Vessel → (Time) → Wine
 
-
 4. Flower → Dye
 
 Flower → (Crushed via Mortar & Pestle) → Pigment
 
 Pigment + Water + Cloth → (Cauldron) → Dyed Cloth
-
-
 
 ---
 
@@ -45,21 +40,17 @@ Stone + Clay → (Kiln) → Brick
 
 Brick + Mortar → (Construction) → Wall
 
-
 6. Ore → Weapon
 
 Iron Ore → (Furnace) → Iron Ingot
 
 Iron Ingot + Wood → (Anvil) → Sword
 
-
 7. Clay → Pottery
 
 Clay + Water → Wet Clay
 
 Wet Clay → (Mold + Kiln) → Jar, Pot, Phial
-
-
 
 ---
 
@@ -73,8 +64,6 @@ Charcoal → (Furnace) → Fuel
 
 Ash + Herb → (Alchemical) → Tonic Base
 
-
-
 ---
 
 🧵 TEXTILE & FABRIC CHAINS
@@ -87,14 +76,11 @@ Thread → (Loom) → Cloth
 
 Cloth + Thread → (Crafting Table) → Clothing
 
-
 10. Leather → Armor
 
 Hide → (Tanning Rack) → Leather
 
 Leather + Iron → (Anvil) → Chestplate, Boots, etc.
-
-
 
 ---
 
@@ -108,14 +94,11 @@ Magical Herb + Essence + Glass Phial → (Cauldron) → Potion
 
 Potion + Gem → (Altar) → Elixir
 
-
 12. Crystal → Rune
 
 Glass + Essence → (Altar) → Crystal
 
 Crystal + Stone + Magical Ink → (Runesmithing) → Rune Stone
-
-
 
 ---
 
@@ -127,17 +110,13 @@ Grain → (Mill) → Flour
 
 Flour + Water + Yeast → (Oven) → Bread
 
-
 14. Meat → Stew
 
 Meat + Vegetable + Water → (Pot + Heat) → Stew
 
-
 15. Cabbage → Sauerkraut
 
 Cabbage + Salt → (Fermented in Barrel) → Sauerkraut
-
-
 
 ---
 
@@ -149,14 +128,11 @@ Stone → (Carved) → Arrowhead
 
 Arrowhead + Wood + Feather → Arrow
 
-
 17. Metal → Armor Set
 
 Iron Ore → Ingot
 
 Ingot + Leather → (Anvil) → Helmet, Greaves, Chestplate, Shield
-
-
 
 ---
 
@@ -167,7 +143,6 @@ Ingot + Leather → (Anvil) → Helmet, Greaves, Chestplate, Shield
 Wood + Nails → Crate, Barrel, Chest, Scrollcase
 
 Leather + Thread → Pouch, Saddlebag
-
 
 19. Metal → Currency
 

@@ -3,16 +3,19 @@
 ## Celestial Bodies
 
 ### Selene (The Greater Moon)
+
 - **Characteristics**: Calm, pale, slow
 - **Domains**: Tide-bringer, guardian of dreams
 - **Orbital Rhythm**: 28-day cycle (mirrors Earth’s moon)
 
 ### Karael (The Lesser Moon)
+
 - **Characteristics**: Fast, silver-blue, wild
 - **Domains**: Omen-weaver, magic-stirrer
 - **Orbital Rhythm**: 14-day cycle (waxing and waning twice for every Selene cycle)
 
 ### Phases
+
 Both moons follow the familiar 8-phase pattern:
 `New → Waxing Crescent → First Quarter → Waxing Gibbous → Full → Waning Gibbous → Last Quarter → Waning Crescent`
 
@@ -30,6 +33,7 @@ Both moons follow the familiar 8-phase pattern:
 ## Detailed Time Tracking
 
 ### Lengths
+
 - **Hour**: 60 minutes
 - **Day**: 24 hours
 - **Week**: 10 days
@@ -38,12 +42,14 @@ Both moons follow the familiar 8-phase pattern:
 - **Total Days in a Year**: 300 days
 
 ### Time of Day
+
 - **Firstlight**: 6 AM - 11 AM
 - **Highsun**: 12 PM - 4 PM
 - **Duskbloom**: 5 PM - 10 PM
 - **Starveil**: 11 PM - 5 AM
 
 ### Alternative Seasons (Regional/Cultural)
+
 1. **Brigide**: Late Winter
 2. **Imbolka**: Early Spring
 3. **Floralis**: Spring
@@ -56,6 +62,7 @@ Both moons follow the familiar 8-phase pattern:
 10. **Hibernis**: Mid-Winter
 
 ### Days of the Week
+
 1. Solthos
 2. Morthos
 3. Blazthos

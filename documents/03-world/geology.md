@@ -3,6 +3,7 @@
 ## Geological World Generation Architecture
 
 ### Planetary Simulation Pipeline
+
 ```python
 # World generation sequence
 1. Generate initial planetary parameters (size, axial tilt, orbital distance)
@@ -18,12 +19,14 @@
 ```
 
 ### Multi-Scale Simulation System
+
 - **Planetary scale**: Continental drift, global climate patterns
 - **Regional scale**: Mountain ranges, river basins, climate zones  
 - **Local scale**: Individual biomes, microclimates, soil types
 - **Temporal scales**: Deep time (millions of years) to seasonal variation
 
 ### Geological Realism Features
+
 ```python
 # Tectonic processes
 - Seafloor spreading creating new oceanic crust
@@ -43,6 +46,7 @@
 ## DNA and Genetics Architecture
 
 ### Core Genetic System (Python)
+
 ```python
 # Example DNA structure
 class DNA:
@@ -71,6 +75,7 @@ class DNA:
 ```
 
 ### Sprite Assembly System (Rust + Python)
+
 - Rust handles real-time sprite composition and caching
 - Python calculates which sprite parts to use based on DNA
 - Modular sprite system with layered components (base body, hair, eyes, clothing, etc.)
@@ -78,6 +83,7 @@ class DNA:
 ## Social Complexity Systems
 
 ### Personality Trait Interactions
+
 ```python
 # Compatibility matrix examples
 trait_compatibility = {
@@ -89,6 +95,7 @@ trait_compatibility = {
 ```
 
 ### Memory and Relationship Systems
+
 - NPCs remember interactions, favors, slights
 - Relationship decay over time without interaction
 - Gossip system - NPCs share information about player and other NPCs
@@ -98,24 +105,28 @@ trait_compatibility = {
 ## Development Priority for Advanced Systems
 
 ### Phase 1: Geological Foundation (Week 8-12)
+
 1. Basic tectonic plate simulation
 2. Elevation and basic climate modeling
 3. River network generation from elevation
 4. Simple biome placement from climate data
 
 ### Phase 2: Climate Complexity (Week 13-16)
+
 5. Atmospheric circulation modeling
 6. Precipitation and temperature patterns  
 7. Seasonal variation and weather systems
 8. Advanced biome classification
 
 ### Phase 3: Geological Processes (Week 17-20)
+
 9. Erosion and landscape evolution
 10. Volcanic activity and mountain building
 11. Glacial processes and ice ages
 12. Soil formation and mineral deposits
 
 ### Phase 4: Biological Integration (Week 21-24)
+
 13. Species distribution based on geography
 14. Migration patterns and barriers
 15. Evolution simulation over geological time
@@ -124,18 +135,21 @@ trait_compatibility = {
 ## Technical Challenges and Solutions
 
 ### Computational Complexity
+
 - Use simplified fluid dynamics models for mantle convection
 - Multi-resolution simulation (detailed local, simplified global)
 - Cache results of expensive geological calculations
 - Use parallel processing for independent tectonic plates
 
 ### Data Management
+
 - Hierarchical data structures for multi-scale simulation
 - Temporal databases for geological history
 - Spatial indexing for efficient biome queries
 - Compression for large elevation and climate datasets
 
 ### Performance Optimization
+
 - Odin for computationally intensive physics simulations
 - Python for high-level coordination and logic
 - C for real-time world streaming and rendering
@@ -144,6 +158,7 @@ trait_compatibility = {
 ## Emergent Gameplay Opportunities
 
 ### Geological Realism Creates Gameplay
+
 - Mineral deposits follow realistic geological processes
 - Rivers provide natural trade routes and settlement locations
 - Mountain passes become strategic chokepoints
@@ -152,6 +167,7 @@ trait_compatibility = {
 - Plate boundaries create earthquake and tsunami risks
 
 ### Dynamic World Events
+
 - Volcanic eruptions reshape local geography
 - River course changes affect trade and settlements
 - Ice ages force population migrations

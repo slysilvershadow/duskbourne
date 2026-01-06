@@ -40,6 +40,7 @@ For complete biome definitions including temperature ranges, latitude, moisture,
 📖 **[Biome Definitions](./biomes.md)**
 
 The biome system includes 14 distinct biomes organized into 6 groups:
+
 - **Forests**: Boreal Forest, Deciduous Forest, Rainforest
 - **Grasslands**: Steppe, Savanna
 - **Deserts**: Polar Desert, Semi-Arid Desert, Sand Desert
@@ -323,4 +324,12 @@ world_layer_properties = {
 		Compile and finalize the world generation process.
 	generate()
 		Runs all stages of simulation in sequence to produce a complete, playable world map.
+
+## See Also
+
+- [Biome Definitions](./biomes.md) - Detailed biome classifications and parameters
+- [Geology](./geology.md) - Rock types, strata, and geological realism
+- [World Simulation Specs](./world-sim-specs.md) - Authoritative rules for tectonics and climate
+- [Cycles](./cycles.md) - Time, seasons, and celestial events
+- [Scar](./scar.md) - World scars and their effects
 ```

@@ -1,9 +1,11 @@
 # Perceived Depth: Stacked 2D Layers & Descent Mechanics
 
 ## Purpose & Narrative Role
+
 Adds logical strata without 3D heresy. Depths birth forbidden lore, Scars pierce layers (Cognitive Pressure *1.5), clans mine Abyssal Crystals.
 
 ## Core Concept
+
 World = vec![Layer; 8] (0 surface, -1 to -7 depths). Connectors (ramps/caves) allow descent. Biome-aware connector placement (volcanic → Lava Tubes, fungal → Root Webs).
 
 ## Quantified Properties
@@ -43,4 +45,5 @@ Surface forest → -1 cave → dim rocky tiles, light 0.7, +0.2 magic.
 Deep Scar -5 → glitches, random teleports 5%/tick.
 
 ## Player Experience Goals
+
 Limited sight breeds paranoia; loot rewards, agents return scarred.
