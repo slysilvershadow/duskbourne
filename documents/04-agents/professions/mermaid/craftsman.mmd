@@ -1,0 +1,48 @@
+flowchart TD
+%% ===== CRAFTSMAN DOMAIN =====
+subgraph Craftsman["🛠️ CRAFTSMAN"]
+    direction TB
+    Apprentling[Apprentling] --> Cartwright[Cartwright]
+    Cartwright --> Wainwright[Wainwright]
+    Wainwright --> Wheelwright[Wheelwright]
+    Wheelwright --> Charioteer[Charioteer]
+    Charioteer --> Siegewright[Siegewright]
+
+    Apprentling --> Caulker[Caulker]
+    Caulker --> Ropemaker[Ropemaker]
+    Ropemaker --> Sailmaker[Sailmaker]
+    Sailmaker -->Rigger[Rigger]
+    Rigger --> Shipwright[Shipwright]
+
+    Apprentling --> Cooper[Cooper]
+    Cooper --> Hooper[Hooper]
+
+    Apprentling --> JoinerCraft[Joiner]
+    JoinerCraft --> CabinetmakerCraft[Cabinetmaker]
+    CabinetmakerCraft --> Furnisher[Furnisher]
+    Furnisher --> Ebenist[Ebenist]
+    Ebenist --> Coffinwright[Coffinwright]
+
+    Apprentling --> Thatcher[Thatcher]
+    Thatcher --> Tiler[Tiler]
+    Tiler --> Roofer[Roofer]
+    Roofer --> Slater[Slater]
+
+    Apprentling --> Sculptor[Sculptor]
+    Sculptor --> Stonecarver[Stonecarver]
+    Stonecarver --> Ivorcarver[Ivorcarver]
+    Ivorcarver --> Statuary[Statuary]
+    Statuary --> Monumentor[Monumentor]
+
+    %% NEW: Insect material crafting
+    Apprentling --> ChitinWorker[Chitin Worker]
+    ChitinWorker --> CarapaceCrafter[Carapace Crafter]
+    CarapaceCrafter --> VenomDistiller[Venom Distiller]
+    VenomDistiller --> BioluminescenceArtisan[Bioluminescence Artisan]
+
+    %% NEW: Aquatic material crafting
+    Apprentling --> CrystalWorker[Crystal Worker]
+    CrystalWorker --> ShellCarver[Shell Carver]
+    ShellCarver --> ElectroOrganHarvester[Electro-Organ Harvester]
+    ElectroOrganHarvester --> MarineBioEngineer[Marine Bio-Engineer]
+end

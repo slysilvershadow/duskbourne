@@ -1,0 +1,15 @@
+flowchart TD
+
+%% ===== TOWN SERVICES DOMAIN =====
+subgraph TownServices["🏙️ TOWN SERVICES"]
+    direction TB
+    ScavengerTS[Scavenger] --> GongFarmer[GongFarmer]
+    GongFarmer --> Raker[Raker]
+    Raker --> NightsoilCollector[NightsoilCollector]
+    NightsoilCollector --> WasteMaster[WasteMaster]
+
+    Lamplighter[Lamplighter] --> Linkboy[Linkboy]
+    Ratcatcher[Ratcatcher] --> VerminController[VerminController]
+    Crier[Crier] --> Bellman[Bellman]
+    Bellman --> TownAnnouncer[TownAnnouncer]
+end

@@ -1,0 +1,53 @@
+flowchart TD
+
+%% ===== STATESMAN DOMAIN =====
+subgraph Statesman["💼 STATESMAN"]
+    direction TB
+    Courtling[Courtling] --> Squire[Squire]
+    Squire --> Esquire[Esquire]
+    Esquire --> Gentleman[Gentleman]
+    Gentleman --> KnightNoble[Knight]
+    KnightNoble --> Baronet[Baronet]
+    Baronet --> Baron[Baron]
+    Baron --> Viscount[Viscount]
+    Viscount --> Earl[Earl]
+    Earl --> Marquess[Marquess]
+    Marquess --> Duke[Duke]
+    Duke --> Prince[Prince]
+    Prince --> King[King]
+
+    Courtling --> ReeveGov[Reeve]
+    ReeveGov --> BailiffGov[Bailiff]
+    BailiffGov --> StewardGov[Steward]
+    StewardGov --> Exchequer[Exchequer]
+    Exchequer --> Treasurer[Treasurer]
+    Treasurer --> Chancellor[Chancellor]
+    Chancellor --> Regent[Regent]
+
+    Courtling --> Pursuivant[Pursuivant]
+    Pursuivant --> Herald[Herald]
+    Herald --> Messenger[Messenger]
+    Messenger --> Emissary[Emissary]
+    Emissary --> Envoy[Envoy]
+    Envoy --> Ambassador[Ambassador]
+    Ambassador --> Diplomat[Diplomat]
+
+    Courtling --> Solicitor[Solicitor]
+    Solicitor --> Attorney[Attorney]
+    Attorney --> Proctor[Proctor]
+    Proctor --> Advocate[Advocate]
+    Advocate --> Barrister[Barrister]
+    Barrister --> Coroner[Coroner]
+    Coroner --> Escheator[Escheator]
+
+    Courtling --> PageCourt[Page]
+    PageCourt --> Courtier[Courtier]
+    Courtier --> ChamberlainCourt[Chamberlain]
+    ChamberlainCourt --> SeneschalCourt[Seneschal]
+
+    Courtling --> Affeeror[Afe eor]
+    Affeeror --> Weighmaster[Weighmaster]
+    Weighmaster --> Exciseman[Exciseman]
+    Exciseman --> Customs[Customs]
+    Customs --> Taxcollector[Taxcollector]
+end

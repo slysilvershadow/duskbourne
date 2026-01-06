@@ -1,0 +1,16 @@
+flowchart TD
+%% ===== HEALER DOMAIN =====
+subgraph Healer["💊 HEALER"]
+    direction TB
+    Lifeward[Lifeward] --> Nurse[Nurse]
+    Nurse --> Leech[Leech]
+    Leech --> Physicker[Physicker]
+    Physicker --> BarberSurgeon[Barber Surgeon]
+    Physicker  --> Midwife[Midwife]
+
+    Lifeward --> Rootdigger[Rootdigger]
+    Rootdigger --> Herbalist[Herbalist]
+    Herbalist --> Apothecary[Apothecary]
+    Apothecary --> Druggist[Druggist]
+
+end

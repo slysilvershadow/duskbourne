@@ -1,0 +1,58 @@
+flowchart TD
+
+%% ===== AGRICULTURE DOMAIN =====
+subgraph Agriculture["🌾 AGRICULTURE"]
+    direction TB
+    Fieldhand[Fieldhand] --> Cottar[Cottar]
+    Cottar --> Villein[Villein]
+    Villein --> Husbandman[Husbandman]
+    Husbandman --> Plowman[Plowman]
+    Plowman --> Yeoman[Yeoman]
+
+    Fieldhand --> Gleaner[Gleaner]
+    Gleaner --> Sower[Sower]
+    Sower --> Reaper[Reaper]
+    Reaper --> Thresher[Thresher]
+
+    Fieldhand --> Gooseherd[Gooseherd]
+    Gooseherd --> Goatherd[Goatherd]
+    Goatherd --> Swineherd[Swineherd]
+    Swineherd --> Neatherd[Neatherd]
+    Neatherd --> Shepherd[Shepherd]
+    Shepherd --> Drover[Drover]
+
+    Fieldhand --> Milkmaid[Milkmaid]
+    Milkmaid --> Dairymaid[Dairymaid]
+    Dairymaid --> Buttermaker[Buttermaker]
+    Buttermaker --> Cheesewright[Cheesewright]
+
+    Fieldhand --> Beekeeper[Beekeeper]
+    Beekeeper --> Apiarist[Apiarist]
+
+    Fieldhand --> Orchardist[Orchardist]
+    Orchardist --> Vinedresser[Vinedresser]
+    Vinedresser --> VintnerAgri[Vintner]
+
+    Fieldhand --> Hopper[Hopper]
+    Hopper --> Maltster[Maltster]
+
+    Fieldhand --> Flaxgrower[Flaxgrower]
+    Flaxgrower --> Retter[Retter]
+    Retter --> Breaker[Breaker]
+    Breaker --> Scutcher[Scutcher]
+    Scutcher --> Heckler[Heckler]
+    Heckler --> Linehandler[Linehandler]
+    Linehandler --> Towhandler[Towhandler]
+    Towhandler --> LinenReeve[Linen Reeve]
+
+    %% NEW: Insect farming
+    Fieldhand --> PollinatorFarmer[Pollinator Farmer]
+    PollinatorFarmer --> HiveManager[Hive Manager]
+    HiveManager --> SwarmDirector[Swarm Director]
+    SwarmDirector --> InsectAgricultureMaster[Insect Agriculture Master]
+
+    %% NEW: Aquatic farming
+    Fieldhand --> ShoreFarmer[Shore Farmer]
+    ShoreFarmer --> TidalPoolCultivator[Tidal Pool Cultivator]
+    TidalPoolCultivator --> MarineAquaculturist[Marine Aquaculturist]
+end

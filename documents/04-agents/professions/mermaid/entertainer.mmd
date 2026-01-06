@@ -1,0 +1,51 @@
+flowchart TD
+%% ===== ENTERTAINER DOMAIN =====
+subgraph Entertainer["🎭 ENTERTAINER"]
+    direction TB
+    Performer[Performer] --> Drummer[Drummer]
+    Drummer --> Timpanist[Timpanist]
+    Timpanist --> Percussionist[Percussionist]
+
+    Performer --> Piper[Piper]
+    Piper --> Flutist[Flutist]
+    Flutist --> Trumpeter[Trumpeter]
+    Trumpeter --> Hornblower[Hornblower]
+
+    Performer --> Fiddler[Fiddler]
+    Fiddler --> Harper[Harper]
+    Harper --> Lutanist[Lutanist]
+    Lutanist --> Violist[Violist]
+
+    Performer --> Minstrel[Minstrel]
+    Minstrel --> Bard[Bard]
+    Bard --> Troubadour[Troubadour]
+    Troubadour --> Jongleur[Jongleur]
+    Jongleur --> Virtuoso[Virtuoso]
+
+    Performer --> Tumbler[Tumbler]
+    Tumbler --> Juggler[Juggler]
+    Juggler --> Acrobat[Acrobat]
+    Acrobat --> Contortionist[Contortionist]
+
+    Performer --> Fool[Fool]
+    Fool --> Jester[Jester]
+    Jester --> CourtJester[CourtJester]
+
+    Performer --> Player[Player]
+    Player --> Actor[Actor]
+    Actor --> Masquer[Masquer]
+    Masquer --> Playwright[Playwright]
+
+    Performer --> Dancer[Dancer]
+    Dancer --> Choreographer[Choreographer]
+
+    Performer --> Storyteller[Storyteller]
+    Storyteller --> Raconteur[Raconteur]
+
+    Performer --> Bearward[Bearward]
+    Bearward --> Dogkeeper[Dogkeeper]
+    Dogkeeper --> Cockmaster[Cockmaster]
+
+    Performer --> Dicer[Dicer]
+    Dicer --> Hazarder[Hazarder]
+end

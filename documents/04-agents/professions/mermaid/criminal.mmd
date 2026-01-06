@@ -1,0 +1,41 @@
+flowchart TD
+%% ===== CRIMINAL DOMAIN =====
+subgraph Criminal["🏴‍☠️ CRIMINAL"]
+    direction TB
+    Rogue[Rogue] --> Cutpurse[Cutpurse]
+    Cutpurse --> Pickpocket[Pickpocket]
+    Pickpocket --> Burglar[Burglar]
+    Burglar --> Footpad[Footpad]
+    Footpad --> BrigandThief[Brigand]
+    BrigandThief --> OutlawThief[Outlaw]
+
+    Rogue --> Vagabond[Vagabond]
+    Vagabond --> Highwayman[Highwayman]
+    Highwayman --> Bandit[Bandit]
+    Bandit --> BrigandHigh[Brigand]
+    BrigandHigh --> OutlawHigh[Outlaw]
+
+    Rogue --> Knifeman[Knifeman]
+    Knifeman --> CutthroatCrim[Cutthroat]
+    CutthroatCrim --> PoisonerCrim[Poisoner]
+    PoisonerCrim --> InfiltratorCrim[Infiltrator]
+    InfiltratorCrim --> SpyCrim[Spy]
+    SpyCrim --> AssassinCrim[Assassin]
+    AssassinCrim --> SpymasterCrim[Spymaster]
+
+    Rogue --> Fence[Fence]
+    Fence --> Smuggler[Smuggler]
+    Smuggler --> Contrabander[Contrabander]
+    Contrabander --> Blackmarketeer[Blackmarketeer]
+    Blackmarketeer --> Underlord[Underlord]
+
+    Rogue --> Cozener[Cozener]
+    Cozener --> Mountebank[Mountebank]
+    Mountebank --> Counterfeiter[Counterfeiter]
+    Counterfeiter --> Forger[Forger]
+    Forger --> Kingpin[Kingpin]
+
+    Rogue --> Poacher[Poacher]
+    Poacher --> TrapperPoach[Trapper]
+    TrapperPoach --> OutlawPoach[Outlaw]
+end

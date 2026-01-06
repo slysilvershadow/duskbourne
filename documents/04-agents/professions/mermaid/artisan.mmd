@@ -1,0 +1,61 @@
+flowchart TD
+%% ===== ARTISAN DOMAIN =====
+subgraph Artisan["⚒️ ARTISAN"]
+    direction TB
+    Craftling[Craftling] --> Forgehand[Forgehand]
+    Forgehand --> Nailsmith[Nailsmith]
+    Nailsmith --> Blacksmith[Blacksmith]
+    Blacksmith --> Farrier[Farrier]
+    Farrier --> Locksmith[Locksmith]
+    Locksmith --> Toolmaker[Toolmaker]
+    Toolmaker --> Bladesmith[Bladesmith]
+    Bladesmith --> Weaponsmith[Weaponsmith]
+    Weaponsmith --> Armorer[Armorer]
+
+    Craftling --> Wiremaker[Wiremaker]
+    Wiremaker --> Silversmith[Silversmith]
+    Silversmith --> Goldsmith[Goldsmith]
+    Goldsmith --> Jeweler[Jeweler]
+    Jeweler --> Gemcutter[Gemcutter]
+    Gemcutter --> Engraver[Engraver]
+    Engraver --> Gilder[Gilder]
+
+    Craftling --> Pewterer[Pewterer]
+    Pewterer --> Brazier[Brazier]
+    Brazier --> Tinker[Tinker]
+    Tinker --> Chainmaker[Chainmaker]
+    Chainmaker --> Bellfounder[Bellfounder]
+    Bellfounder --> Founder[Founder]
+
+    Craftling --> Woodwright[Woodwright]
+    Woodwright --> Basketmaker[Basketmaker]
+    Woodwright --> Carpenter[Carpenter]
+    Carpenter --> Joiner[Joiner]
+    Joiner --> Cabinetmaker[Cabinetmaker]
+    Cabinetmaker --> Turner[Turner]
+    Turner --> Carver[Carver]
+    Carver --> Horner[Horner]
+    Horner --> Masterwright[Masterwright]
+
+    Carver --> Bowyer[Bowyer]
+    Bowyer --> Fletcher[Fletcher]
+    Fletcher --> Arrowsmith[Arrowsmith]
+
+    Craftling --> Potter[Potter]
+    Potter --> Earthenware[Earthenware]
+    Earthenware --> Ceramicist[Ceramicist]
+
+    Earthenware --> Brickmaker[Brickmaker]
+    Brickmaker --> Bricklayer[Bricklayer]
+    Bricklayer --> Mason[Mason]
+    Mason --> Stonemason[Stonemason]
+    Stonemason --> Paviour[Paviour]
+    Paviour --> Quarryman[Quarryman]
+
+    Craftling --> Glazier[Glazier]
+    Glazier --> Glassblower[Glassblower]
+    Glassblower --> Stainer[Stainer]
+
+    Craftling --> Pinmaker[Pinmaker]
+    Craftling --> Needlemaker[Needlemaker]
+end

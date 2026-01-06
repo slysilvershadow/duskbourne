@@ -1,0 +1,34 @@
+flowchart TD
+%% ===== MAGE DOMAIN =====
+subgraph Mage["🔮 MAGE"]
+    direction TB
+    Arcaneling[Arcaneling] --> Apprentice[Apprentice]
+    Apprentice --> Adept[Adept]
+    Adept --> Magus[Magus]
+    Magus --> Spellweaver[Spellweaver]
+    Spellweaver --> Runemaster[Runemaster]
+    Runemaster --> Sorcerer[Sorcerer]
+    Sorcerer --> Archmage[Archmage]
+
+    Arcaneling --> Mixologist[Mixologist]
+    Mixologist --> Alchemist[Alchemist]
+    Alchemist --> Potioner[Potioner]
+    Potioner --> Enchanter[Enchanter]
+    Enchanter --> Artificer[Artificer]
+    Artificer --> Transmuter[Transmuter]
+
+    Arcaneling --> Stargazer[Stargazer]
+    Stargazer --> Astronomer[Astronomer]
+    Astronomer --> Astrologer[Astrologer]
+    Astrologer --> Augur[Augur]
+    Augur --> Diviner[Diviner]
+    Diviner --> Oracle[Oracle]
+
+    Arcaneling --> Battlemage[Battlemage]
+    Battlemage --> Spellblade[Spellblade]
+    Spellblade --> Hexer[Hexer]
+    Hexer --> Warlock[Warlock]
+    Warlock --> Warmage[Warmage]
+    Warmage --> ArchmageWar[Archmage]
+
+end

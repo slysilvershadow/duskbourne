@@ -1,0 +1,34 @@
+flowchart TD
+ 
+%% ===== EXPLORER DOMAIN =====
+subgraph Explorer["🧭 EXPLORER"]
+    direction TB
+    Wayfarer[Wayfarer] --> Scout[Scout]
+    Scout --> Outrider[Outrider]
+    Outrider --> Pathfinder[Pathfinder]
+    Pathfinder --> Surveyor[Surveyor]
+    Surveyor --> Cartographer[Cartographer]
+    Cartographer --> Navigator[Navigator]
+    Navigator --> ExplorerMaster[Explorer]
+
+    Wayfarer --> Cabinboy[Cabinboy]
+    Cabinboy --> Deckhand[Deckhand]
+    Deckhand --> SailorExp[Sailor]
+    SailorExp --> Mariner[Mariner]
+    Mariner --> Pilot[Pilot]
+    Pilot --> Boatswain[Boatswain]
+    Boatswain --> Coxswain[Coxswain]
+    Coxswain --> QuartermasterExp[Quartermaster]
+    QuartermasterExp --> Purser[Purser]
+    Purser --> CaptainExp[Captain]
+    CaptainExp --> CommodoreExp[Commodore]
+    CommodoreExp --> AdmiralExp[Admiral]
+
+    Wayfarer --> Delver[Delver]
+    Delver --> Digger[Digger]
+    Digger --> MinerExp[Miner]
+    MinerExp --> SapperExp[Sapper]
+    SapperExp --> Quarryman[Quarryman]
+    Quarryman --> Prospector[Prospector]
+    Prospector --> Smelter[Smelter]
+end

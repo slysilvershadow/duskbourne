@@ -1,0 +1,44 @@
+flowchart TD
+
+%% ===== HOSPITALITY DOMAIN =====
+subgraph Hospitality["🏨 HOSPITALITY"]
+    direction TB
+    Hearthling[Hearthling] --> Page[Page]
+    Page --> Footman[Footman]
+    Footman --> Valet[Valet]
+    Valet --> Butler[Butler]
+    Butler --> StewardHosp[Steward]
+    StewardHosp --> Chamberlain[Chamberlain]
+    Chamberlain --> Seneschal[Seneschal]
+
+    Hearthling --> Scullion[Scullion]
+    Scullion --> Potboy[Potboy]
+    Potboy --> Cook[Cook]
+    Cook --> Roaster[Roaster]
+    Roaster --> Pastrycook[Pastrycook]
+    Pastrycook --> Baker[Baker]
+    Baker --> Headchef[Headchef]
+
+    Hearthling --> Cupbearer[Cupbearer]
+    Cupbearer --> Tapster[Tapster]
+    Tapster --> Alewife[Alewife]
+    Alewife --> BrewerHosp[BrewerHosp]
+    BrewerHosp --> VintnerHosp[VintnerHosp]
+    VintnerHosp --> Sommelier[Sommelier]
+
+    Hearthling --> Ostler[Ostler]
+    Ostler --> Groom[Groom]
+    Groom --> Stablehand[Stablehand]
+    Stablehand --> Taverner[Taverner]
+    Taverner --> Innkeeper[Innkeeper]
+    Innkeeper --> Hosteler[Hosteler]
+
+    Hearthling --> Chambermaid[Chambermaid]
+    Chambermaid --> Laundress[Laundress]
+    Laundress --> Housekeeper[Housekeeper]
+
+    Hearthling --> Ewerer[Ewerer]
+    Ewerer --> Carver[Carver]
+    Carver --> Sewer[Sewer]
+    Sewer --> Pantler[Pantler]
+end

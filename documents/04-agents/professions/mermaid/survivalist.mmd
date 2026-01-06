@@ -1,0 +1,34 @@
+flowchart TD
+%% ====== SURVIVALIST DOMAIN =====
+subgraph Survivalist["🌿 SURVIVALIST DOMAIN"]
+    direction TB
+    %% ——— Hunting / Wilds Progression ———
+    Wilding[Wilding] --> Tracker[Tracker]
+    Tracker --> Trapper[Trapper]
+    Trapper --> Huntsman[Huntsman]
+    Huntsman --> Falconer[Falconer]
+    Falconer --> Warrener[Warrener]
+    Warrener --> Gamekeeper[Gamekeeper]
+    %% ——— Forestry Progression ———
+    Wilding --> Woodcutter[Woodcutter]
+    Woodcutter --> Faggoter[Faggoter]
+    Faggoter --> Collier[Collier]
+    Collier --> Lumberjack[Lumberjack]
+    Lumberjack --> Forester[Forester]
+    Forester --> Woodward[Woodward]
+    Woodward --> Verderer[Verderer]
+    Verderer --> Parker[Parker]
+    %% ——— Aquatic Progression ———
+    Wilding --> ShoreGatherer[Shore Gatherer] 
+    ShoreGatherer --> Netter[Netter] 
+    Netter --> SparkSkitterHarvester[Spark-Skitter Harvester] 
+    SparkSkitterHarvester --> CrystalBellHarvester[Crystal-Bell Harvester] 
+    CrystalBellHarvester --> CephalogastropodHunter[Cephalogastropod Hunter] 
+    CephalogastropodHunter --> MantaSharkHunter[Manta-Shark Hunter] 
+    %% ——— Insect Progression ———
+    Wilding --> InsectGatherer[Insect Gatherer] 
+    InsectGatherer --> PollinatorHarvester[Pollinator Harvester] 
+    PollinatorHarvester --> PredatorInsectHunter[Predator-Insect Hunter] 
+    PredatorInsectHunter --> SwarmController[Swarm Controller] 
+    SwarmController --> Exterminator[Exterminator] 
+end

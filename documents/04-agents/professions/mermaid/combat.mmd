@@ -1,0 +1,65 @@
+flowchart TD
+    %% ============================
+    %%   COMBAT DOMAIN
+    %% ============================
+
+    subgraph Combat["⚔️ COMBAT"]
+        direction TB
+        Recruit[Recruit] --> Footsoldier[Footsoldier]
+        Footsoldier --> Pikeman[Pikeman]
+        Pikeman --> Halberdier[Halberdier]
+        Halberdier --> ManAtArms[ManAtArms]
+        ManAtArms --> Swordsman[Swordsman]
+        Swordsman --> Knight[Knight]
+        Knight --> Champion[Champion]
+        Champion --> Armsmaster[Armsmaster]
+        Armsmaster --> MarshalInf[Marshal]
+
+        Recruit --> Rider[Rider]
+        Rider --> Lancer[Lancer]
+        Lancer --> Cavalry[Cavalry]
+        Cavalry --> Cavalier[Cavalier]
+        Cavalier --> KnightCav[Knight]
+        KnightCav --> ChampionCav[Champion]
+        ChampionCav --> MarshalCav[Marshal]
+
+        Recruit --> Bowman[Bowman]
+        Bowman --> Archer[Archer]
+        Archer --> Crossbowman[Crossbowman]
+        Crossbowman --> Longbowman[Longbowman]
+        Longbowman --> Marksman[Marksman]
+        Marksman --> CaptainArch[Captain]
+        CaptainArch --> MarshalArch[Marshal]
+
+        %% UPDATED: Insect combat
+        Recruit --> InsectFighter[Insect Fighter]
+        InsectFighter --> SwarmBreaker[Swarm Breaker]
+        SwarmBreaker --> VenomHunter[Venom Hunter]
+        VenomHunter --> HiveDestroyer[Hive Destroyer]
+
+        %% UPDATED: Aquatic defense
+        Recruit --> ShoreGuard[Shore Guard]
+        ShoreGuard --> MarineHunter[Marine Hunter]
+        MarineHunter --> DeepWaterDefender[Deep Water Defender]
+
+        Recruit --> Sapper[Sapper]
+        Sapper --> MinerCombat[MinerCombat]
+        MinerCombat --> Bombardier[Bombardier]
+        Bombardier --> SiegeEngineer[Siege Engineer]
+        SiegeEngineer --> Siegewright[Siegewright]
+
+        Recruit --> Seaman[Seaman]
+        Seaman --> Sailor[Sailor]
+        Sailor --> Bosun[Bosun]
+        Bosun --> Quartermaster[Quartermaster]
+        Quartermaster --> CaptainNav[Captain]
+        CaptainNav --> Commodore[Commodore]
+        Commodore --> Admiral[Admiral]
+
+        Recruit --> InfiltratorCombat[Infiltrator]
+        InfiltratorCombat --> SpyCombat[Spy]
+        SpyCombat --> Poisoner[Poisoner]
+        Poisoner --> Cutthroat[Cutthroat]
+        Cutthroat --> Assassin[Assassin]
+        Assassin --> Spymaster[Spymaster]
+    end

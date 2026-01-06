@@ -1,0 +1,75 @@
+flowchart TD
+%% ===== MERCHANT DOMAIN =====
+subgraph Merchant["💰 MERCHANT"]
+    direction TB
+    Barterkin[Barterkin] --> Hawker[Hawker]
+    Hawker --> Peddler[Peddler]
+    Peddler --> Chapman[Chapman]
+    Chapman --> Huckster[Huckster]
+    Huckster --> Monger[Monger]
+    Monger --> MerchantTrade[Merchant]
+    MerchantTrade --> Trader[Trader]
+    Trader --> Magnate[Magnate]
+
+    Barterkin --> Mercer[Mercer]
+    Mercer --> Draper[Draper]
+    Draper --> Silkmerchant[Silkmerchant]
+
+    Barterkin --> Costermonger[Costermonger]
+    Costermonger --> Eggmonger[Eggmonger]
+    Eggmonger --> Cheesemonger[Cheesemonger]
+    Cheesemonger --> Fishmonger[Fishmonger]
+    Fishmonger --> ButcherMerch[Butcher]
+    ButcherMerch --> Poulter[Poulter]
+
+    Barterkin --> Grocer[Grocer]
+    Grocer --> Spicer[Spicer]
+    Spicer --> Salter[Salter]
+    Salter --> Oilman[Oilman]
+
+    Barterkin --> Perfumer[Perfumer]
+    Perfumer --> Gemmerchant[Gem Merchant]
+    Gemmerchant --> Artdealer[Art Dealer]
+
+    Barterkin --> Chandler[Chandler]
+    Chandler --> Shipchandler[Shipchandler]
+    
+    Barterkin --> Ironmonger[Ironmonger]
+    Ironmonger --> Woolmonger[Woolmonger]
+    Woolmonger --> Cornmonger[Cornmonger]
+    Cornmonger --> GrainFactor[GrainFactor]
+    GrainFactor --> Stapler[Stapler]
+
+    Barterkin --> Wharfinger[Wharfinger]
+    Wharfinger --> Factor[Factor]
+    Factor --> Stapler
+
+    Barterkin --> Runner[Runner]
+    Runner --> Courier[Courier]
+    Courier --> MessengerMerch[Messenger]
+    MessengerMerch --> Postrider[Postrider]
+    Postrider --> Postmaster[Postmaster]
+
+    Barterkin --> Assayer[Assayer]
+    Assayer --> Moneychanger[Moneychanger]
+    Moneychanger --> Moneylender[Moneylender]
+    Moneylender --> Banker[Banker]
+    Banker --> GoldsmithMerch[Goldsmith]
+
+    Barterkin --> Reckoner[Reckoner]
+    Reckoner --> Accountant[Accountant]
+    Accountant --> Auditor[Auditor]
+    Accountant --> TaxFarmer[TaxFarmer]
+
+    %% NEW: Insect goods trade
+    Barterkin --> InsectGoodsTrader[Insect Goods Trader]
+    InsectGoodsTrader --> PollenMerchant[Pollen Merchant]
+    PollenMerchant --> VenomTrader[Venom Trader]
+    VenomTrader --> ChitinMagnate[Chitin Magnate]
+
+    %% NEW: Aquatic goods trade
+    Barterkin --> MarineGoodsTrader[Marine Goods Trader]
+    MarineGoodsTrader --> CrystalMerchant[Crystal Merchant]
+    CrystalMerchant --> ElectroOrganTrader[Electro-Organ Trader]
+    ElectroOrganTrader --> MarineExporter[Marine Exporter]
+end

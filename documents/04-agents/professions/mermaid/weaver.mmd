@@ -1,0 +1,39 @@
+flowchart TD
+%% ===== WEAVER DOMAIN =====
+subgraph Weaver["🧵 WEAVER"]
+    direction TB
+    Threadling[Threadling] --> Carder[Carder]
+    Carder --> Comber[Comber]
+    Comber --> Spinner[Spinner]
+    Spinner --> WeaverText[Weaver]
+    WeaverText --> Fuller[Fuller]
+    Fuller --> Bleacher[Bleacher]
+    Bleacher --> Dyer[Dyer]
+
+    Threadling --> Seamstress[Seamstress]
+    Seamstress --> Tailor[Tailor]
+    Tailor --> Embroiderer[Embroiderer]
+    Embroiderer --> Lacemaker[Lacemaker]
+    Lacemaker --> Quilter[Quilter]
+
+    Threadling --> Hosier[Hosier]
+    Hosier --> Glover[Glover]
+    Glover --> Hatter[Hatter]
+    Hatter --> Milliner[Milliner]
+
+    Threadling --> Cobbler[Cobbler]
+    Cobbler --> Cordwainer[Cordwainer]
+
+    Threadling --> Rugmaker[Rugmaker]
+    Rugmaker --> Tapestrier[Tapestrier]
+    Tapestrier --> Vesturer[Vesturer]
+
+    Threadling --> RopemakerWeav[Ropemaker]
+    RopemakerWeav --> Netmaker[Netmaker]
+    Netmaker --> Tentmaker[Tentmaker]
+
+    Threadling --> Felter[Felter]
+
+    Loomling[Loomling] --> Loomwright[Loomwright]
+    Loomwright --> TapestryMaster[Tapestry Master]
+end

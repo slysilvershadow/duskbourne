@@ -1,0 +1,56 @@
+flowchart TD
+%% ===== SCHOLAR DOMAIN =====
+subgraph Scholar["📚 SCHOLAR"]
+    direction TB
+    Inkling[Inkling] --> Usher[Usher]
+    Usher --> Pedagogue[Pedagogue]
+    Pedagogue --> Tutor[Tutor]
+    Tutor --> Schoolmaster[Schoolmaster]
+    Schoolmaster --> Bachelor[Bachelor]
+    Bachelor --> Master[Master]
+    Master --> Doctor[Doctor]
+    Doctor --> Fellow[Fellow]
+    Fellow --> Lecturer[Lecturer]
+    Lecturer --> Professor[Professor]
+
+    Inkling --> Copyist[Copyist]
+    Copyist --> Scribe[Scribe]
+    Scribe --> Scrivener[Scrivener]
+    Scrivener --> Clerk[Clerk]
+    Clerk --> Notary[Notary]
+    Notary --> Parchmenter[Parchmenter]
+    Parchmenter --> Inkmaker[Inkmaker]
+
+    Inkling --> Scribe
+    Scribe --> Archivist[Archivist]
+    Archivist --> Librarian[Librarian]
+    Librarian --> Chronicler[Chronicler]
+    Chronicler --> Historiographer[Historiographer]
+
+    Inkling --> Illuminator[Illuminator]
+    Illuminator --> Calligrapher[Calligrapher]
+    Calligrapher --> Limner[Limner]
+
+    Inkling --> Thinker[Thinker]
+    Thinker --> Philosopher[Philosopher]
+    Philosopher --> Theologian[Theologian]
+    Theologian --> Rhetorician[Rhetorician]
+    Rhetorician --> Sage[Sage]
+
+    Inkling --> Naturalist[Naturalist]
+    Naturalist --> Mathematician[Mathematician]
+    Mathematician --> AlchemistSchol[Alchemist]
+    AlchemistSchol --> Scientist[Scientist]
+    Scientist --> AstrolabeMaker[AstrolabeMaker]
+
+    %% NEW: Ecosystem studies
+    Inkling --> InsectObserver[Insect Observer]
+    InsectObserver --> Entomologist[Entomologist]
+    Entomologist --> SwarmBehaviorist[Swarm Behaviorist]
+    SwarmBehaviorist --> HiveMindResearcher[Hive-Mind Researcher]
+
+    Inkling --> MarineObserver[Marine Observer]
+    MarineObserver --> MarineBiologist[Marine Biologist]
+    MarineBiologist --> ElectroBiologyResearcher[Electro-Biology Researcher]
+    ElectroBiologyResearcher --> DeepSeaScientist[Deep Sea Scientist]
+end

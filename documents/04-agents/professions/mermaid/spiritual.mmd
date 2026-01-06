@@ -1,0 +1,63 @@
+flowchart TD
+%% ===== SPIRITUAL DOMAIN =====
+subgraph Spiritual["🙏 SPIRITUAL"]
+    direction TB
+    Neophyte[Neophyte] --> Acolyte[Acolyte]
+    Acolyte --> Deacon[Deacon]
+    Deacon --> Curate[Curate]
+    Curate --> Priest[Priest]
+    Priest --> Parson[Parson]
+    Parson --> Vicar[Vicar]
+    Vicar --> Rector[Rector]
+    Rector --> Canon[Canon]
+    Canon --> Bishop[Bishop]
+    Bishop --> Archbishop[Archbishop]
+    Archbishop --> Cardinal[Cardinal]
+    Cardinal --> Pope[Pope]
+
+    Neophyte --> Novice[Novice]
+    Novice --> Monk[Monk]
+    Monk --> Friar[Friar]
+    Friar --> Prior[Prior]
+    Prior --> Abbot[Abbot]
+    Monk --> ScriptoriumMaster[ScriptoriumMaster]
+    ScriptoriumMaster --> IlluminatorMonk[IlluminatorMonk]
+    Cellarer[Cellarer] --> BrewmasterMonk[BrewmasterMonk]
+    Almoner[Almoner] --> CharitySteward[CharitySteward]
+
+    Neophyte --> NoviceNun[NoviceNun]
+    NoviceNun --> Nun[Nun]
+    Nun --> Prioress[Prioress]
+    Prioress --> Abbess[Abbess]
+
+    Neophyte --> Chorister[Chorister]
+    Chorister --> Cantor[Cantor]
+    Cantor --> Bellringer[Bellringer]
+    Bellringer --> Sexton[Sexton]
+    Sexton --> Sacristan[Sacristan]
+
+    Neophyte --> Cellarer2[Cellarer]
+    Cellarer2 --> Almoner2[Almoner]
+    Almoner2 --> Infirmarer[Infirmarer]
+    Infirmarer --> Hospitaller[Hospitaller]
+
+    Neophyte --> Anchorite[Anchorite]
+    Anchorite --> Hermit[Hermit]
+    Hermit --> Pilgrim[Pilgrim]
+
+    Neophyte --> Preacher[Preacher]
+    Preacher --> Pardoner[Pardoner]
+    Pardoner --> Summoner[Summoner]
+
+    Neophyte --> HerbalistSpir[Herbalist]
+    HerbalistSpir --> BotanistSpir[Botanist]
+    BotanistSpir --> NaturalistSpir[Naturalist]
+    NaturalistSpir --> Druid[Druid]
+
+    Neophyte --> Mystic[Mystic]
+    Mystic --> Seer[Seer]
+    Seer --> Prophet[Prophet]
+    Prophet --> OracleSpir[Oracle]
+
+    HerbalistHeal[Herbalist] -.-> BotanistSpir
+end
