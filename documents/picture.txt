@@ -1,0 +1,43 @@
+Learning Path
+Orientation <—> Vision <—> The World <—> Life <—> Rules <—> Matter <—> Machine 
+1. Learn the Language
+Intro
+About
+Glossary
+Documentation Style Guide
+2. Understand the Promise
+GDD
+Design
+Marketing
+3. A Planet Before People
+World
+Cycles
+Geology
+Biomes
+Biome Transitions
+World Simulation Specs
+4. Agents Emerge
+Agent System Overview
+Genetics
+Genetic Traits
+Personality
+Trait Evolution
+Behavior
+Clans
+Magic Addiction
+5. Pressure and Choice
+Actions
+Needs
+Stats
+Skills
+6. Resources and Transformation
+Attributes
+Flora
+Minerals
+Items
+Crafting and Chains
+~Maintenance and Contribution~
+Architecture
+Specifications
+Project Structure
+TDD

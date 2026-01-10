@@ -20,43 +20,43 @@ Establish the technical foundation with ECS architecture, basic rendering, and d
 
 1. **Rust ECS Framework Setup** (Weeks 1-2)
 
-  - Implement Bevy/Hecs ECS core
-  - Define base component types (Transform, Sprite, Physics)
-  - Set up entity management and queries
-  - **Dependencies**: None
-  - **Deliverable**: ECS test suite with 1000+ entities
+- Implement Bevy/Hecs ECS core
+- Define base component types (Transform, Sprite, Physics)
+- Set up entity management and queries
+- **Dependencies**: None
+- **Deliverable**: ECS test suite with 1000+ entities
 
-2. **YAML Data Loading System** (Weeks 2-3)
+1. **YAML Data Loading System** (Weeks 2-3)
 
-  - Rust YAML parser for game content
-  - RON configuration loader
-  - Hot-reload capability for development
-  - **Dependencies**: ECS Framework
-  - **Deliverable**: Load biomes, items, and basic agent templates
+- Rust YAML parser for game content
+- RON configuration loader
+- Hot-reload capability for development
+- **Dependencies**: ECS Framework
+- **Deliverable**: Load biomes, items, and basic agent templates
 
-3. **Basic Rendering Pipeline** (Weeks 3-4)
+1. **Basic Rendering Pipeline** (Weeks 3-4)
 
-  - Rust-based 2D renderer (wgpu/Bevy)
-  - Sprite batching and layering
-  - Camera system with zoom/pan
-  - **Dependencies**: ECS Framework
-  - **Deliverable**: Render 1000+ sprites at 60 FPS
+- Rust-based 2D renderer (wgpu/Bevy)
+- Sprite batching and layering
+- Camera system with zoom/pan
+- **Dependencies**: ECS Framework
+- **Deliverable**: Render 1000+ sprites at 60 FPS
 
-4. **Python Scripting Bridge** (Weeks 4-6)
+1. **Python Scripting Bridge** (Weeks 4-6)
 
-  - PyO3 Rust-Python bindings
-  - Mod API foundation
-  - Content tool integration
-  - **Dependencies**: Data Loading System
-  - **Deliverable**: Python scripts can modify Rust ECS entities
+- PyO3 Rust-Python bindings
+- Mod API foundation
+- Content tool integration
+- **Dependencies**: Data Loading System
+- **Deliverable**: Python scripts can modify Rust ECS entities
 
-5. **TypeScript UI Framework** (Weeks 5-8)
+1. **TypeScript UI Framework** (Weeks 5-8)
 
-  - Tauri desktop app setup
-  - React component library
-  - IPC communication with Rust
-  - **Dependencies**: None (parallel track)
-  - **Deliverable**: Basic editor UI for content creation
+- Tauri desktop app setup
+- React component library
+- IPC communication with Rust
+- **Dependencies**: None (parallel track)
+- **Deliverable**: Basic editor UI for content creation
 
 ### Milestones
 
@@ -81,36 +81,36 @@ Build the geological and environmental simulation foundation that makes the worl
 
 1. **Tectonic Plate Simulation** (Weeks 9-12)
 
-  - Plate generation and movement physics
-  - Collision, subduction, and rifting algorithms
-  - Elevation map generation
-  - **Dependencies**: Foundation complete
-  - **Deliverable**: Realistic continents and mountain ranges
+- Plate generation and movement physics
+- Collision, subduction, and rifting algorithms
+- Elevation map generation
+- **Dependencies**: Foundation complete
+- **Deliverable**: Realistic continents and mountain ranges
 
-2. **Climate & Hydrology Systems** (Weeks 13-16)
+1. **Climate & Hydrology Systems** (Weeks 13-16)
 
-  - Temperature gradient calculations
-  - Wind and precipitation modeling
-  - River network generation
-  - Lake and watershed formation
-  - **Dependencies**: Tectonic simulation
-  - **Deliverable**: Dynamic weather patterns affecting terrain
+- Temperature gradient calculations
+- Wind and precipitation modeling
+- River network generation
+- Lake and watershed formation
+- **Dependencies**: Tectonic simulation
+- **Deliverable**: Dynamic weather patterns affecting terrain
 
-3. **Biome Placement Engine** (Weeks 17-20)
+1. **Biome Placement Engine** (Weeks 17-20)
 
-  - Multi-variable biome evaluation
-  - Transition zone generation
-  - Seasonal variation logic
-  - **Dependencies**: Climate systems
-  - **Deliverable**: 14 biome types with realistic distribution
+- Multi-variable biome evaluation
+- Transition zone generation
+- Seasonal variation logic
+- **Dependencies**: Climate systems
+- **Deliverable**: 14 biome types with realistic distribution
 
-4. **Resource Distribution** (Weeks 21-24)
+1. **Resource Distribution** (Weeks 21-24)
 
-  - Geological resource placement
-  - Biome-dependent flora/fauna
-  - Seasonal availability cycles
-  - **Dependencies**: Biome placement
-  - **Deliverable**: Mineable ores, harvestable plants, spawnable creatures
+- Geological resource placement
+- Biome-dependent flora/fauna
+- Seasonal availability cycles
+- **Dependencies**: Biome placement
+- **Deliverable**: Mineable ores, harvestable plants, spawnable creatures
 
 ### Milestones
 
@@ -135,35 +135,35 @@ Create autonomous agents with genetics, needs, emotions, and emergent behavior.
 
 1. **DNA & Appearance System** (Weeks 25-28)
 
-  - Genetic inheritance algorithms
-  - Modular sprite assembly
-  - Aging and variation systems
-  - **Dependencies**: World generation
-  - **Deliverable**: Procedurally generated agent appearances
+- Genetic inheritance algorithms
+- Modular sprite assembly
+- Aging and variation systems
+- **Dependencies**: World generation
+- **Deliverable**: Procedurally generated agent appearances
 
-2. **Needs & Stats Framework** (Weeks 29-32)
+1. **Needs & Stats Framework** (Weeks 29-32)
 
-  - Physical/emotional need systems
-  - Stat calculation and modifiers
-  - Health, energy, and morale tracking
-  - **Dependencies**: DNA system
-  - **Deliverable**: Agents respond to hunger, fatigue, social needs
+- Physical/emotional need systems
+- Stat calculation and modifiers
+- Health, energy, and morale tracking
+- **Dependencies**: DNA system
+- **Deliverable**: Agents respond to hunger, fatigue, social needs
 
-3. **Basic AI Behaviors** (Weeks 33-36)
+1. **Basic AI Behaviors** (Weeks 33-36)
 
-  - Goal-oriented decision making
-  - Pathfinding and movement
-  - Survival behaviors (eat, sleep, shelter)
-  - **Dependencies**: Needs framework
-  - **Deliverable**: Agents autonomously survive and explore
+- Goal-oriented decision making
+- Pathfinding and movement
+- Survival behaviors (eat, sleep, shelter)
+- **Dependencies**: Needs framework
+- **Deliverable**: Agents autonomously survive and explore
 
-4. **Social Systems Foundation** (Weeks 37-40)
+1. **Social Systems Foundation** (Weeks 37-40)
 
-  - Relationship modeling
-  - Basic communication
-  - Family and clan structures
-  - **Dependencies**: Basic AI
-  - **Deliverable**: Agents form basic social bonds
+- Relationship modeling
+- Basic communication
+- Family and clan structures
+- **Dependencies**: Basic AI
+- **Deliverable**: Agents form basic social bonds
 
 ### Milestones
 
@@ -188,35 +188,35 @@ Implement crafting, skills, reproduction, and dynamic world events.
 
 1. **Crafting & Inventory** (Weeks 41-44)
 
-  - Item system with durability/quality
-  - Recipe engine with experimentation
-  - Container and storage mechanics
-  - **Dependencies**: Agent systems
-  - **Deliverable**: Agents craft tools, build shelters, manage resources
+- Item system with durability/quality
+- Recipe engine with experimentation
+- Container and storage mechanics
+- **Dependencies**: Agent systems
+- **Deliverable**: Agents craft tools, build shelters, manage resources
 
-2. **Skills & Progression** (Weeks 45-48)
+1. **Skills & Progression** (Weeks 45-48)
 
-  - Skill improvement through practice
-  - Teaching and mentorship systems
-  - Stat growth and specialization
-  - **Dependencies**: Crafting system
-  - **Deliverable**: Agents develop expertise and teach others
+- Skill improvement through practice
+- Teaching and mentorship systems
+- Stat growth and specialization
+- **Dependencies**: Crafting system
+- **Deliverable**: Agents develop expertise and teach others
 
-3. **Reproduction & Life Cycles** (Weeks 49-52)
+1. **Reproduction & Life Cycles** (Weeks 49-52)
 
-  - Romantic bonding and reproduction
-  - Childhood development stages
-  - Inheritance and generational change
-  - **Dependencies**: Social systems
-  - **Deliverable**: Multi-generational agent societies
+- Romantic bonding and reproduction
+- Childhood development stages
+- Inheritance and generational change
+- **Dependencies**: Social systems
+- **Deliverable**: Multi-generational agent societies
 
-4. **Weather & Disaster Systems** (Weeks 53-56)
+1. **Weather & Disaster Systems** (Weeks 53-56)
 
-  - Dynamic weather simulation
-  - Natural disasters (floods, wildfires)
-  - Environmental impact on agents
-  - **Dependencies**: World generation complete
-  - **Deliverable**: Weather affects gameplay, disasters create emergent events
+- Dynamic weather simulation
+- Natural disasters (floods, wildfires)
+- Environmental impact on agents
+- **Dependencies**: World generation complete
+- **Deliverable**: Weather affects gameplay, disasters create emergent events
 
 ### Milestones
 
@@ -241,35 +241,35 @@ Create the user interface, polish the experience, and optimize performance.
 
 1. **Game UI Development** (Weeks 57-60)
 
-  - HUD with needs meters and stats
-  - Radial menus and inventory screens
-  - World map and navigation
-  - **Dependencies**: All core systems
-  - **Deliverable**: Complete game interface
+- HUD with needs meters and stats
+- Radial menus and inventory screens
+- World map and navigation
+- **Dependencies**: All core systems
+- **Deliverable**: Complete game interface
 
-2. **Content Editor Tools** (Weeks 61-64)
+1. **Content Editor Tools** (Weeks 61-64)
 
-  - Visual biome editor
-  - Agent trait designer
-  - Item and recipe editors
-  - **Dependencies**: TypeScript UI framework
-  - **Deliverable**: Full content creation suite
+- Visual biome editor
+- Agent trait designer
+- Item and recipe editors
+- **Dependencies**: TypeScript UI framework
+- **Deliverable**: Full content creation suite
 
-3. **Performance Optimization** (Weeks 65-68)
+1. **Performance Optimization** (Weeks 65-68)
 
-  - Profiling and bottleneck identification
-  - Multi-threading improvements
-  - Memory optimization
-  - **Dependencies**: Alpha release
-  - **Deliverable**: 60 FPS with 1000+ agents
+- Profiling and bottleneck identification
+- Multi-threading improvements
+- Memory optimization
+- **Dependencies**: Alpha release
+- **Deliverable**: 60 FPS with 1000+ agents
 
-4. **Audio & Visual Polish** (Weeks 69-72)
+1. **Audio & Visual Polish** (Weeks 69-72)
 
-  - Sound effects and ambient audio
-  - Particle effects and animations
-  - UI animations and transitions
-  - **Dependencies**: UI development
-  - **Deliverable**: Polished visual and audio experience
+- Sound effects and ambient audio
+- Particle effects and animations
+- UI animations and transitions
+- **Dependencies**: UI development
+- **Deliverable**: Polished visual and audio experience
 
 ### Milestones
 
@@ -294,35 +294,35 @@ Comprehensive testing, balancing, and community release.
 
 1. **Alpha Testing & Balancing** (Weeks 73-76)
 
-  - Playtesting sessions
-  - Balance adjustments
-  - Bug fixing and stability
-  - **Dependencies**: Beta candidate
-  - **Deliverable**: Stable alpha build
+- Playtesting sessions
+- Balance adjustments
+- Bug fixing and stability
+- **Dependencies**: Beta candidate
+- **Deliverable**: Stable alpha build
 
-2. **Modding API Completion** (Weeks 77-80)
+1. **Modding API Completion** (Weeks 77-80)
 
-  - Python API documentation
-  - Example mods and tutorials
-  - Community mod repository
-  - **Dependencies**: Content editors
-  - **Deliverable**: Full modding ecosystem
+- Python API documentation
+- Example mods and tutorials
+- Community mod repository
+- **Dependencies**: Content editors
+- **Deliverable**: Full modding ecosystem
 
-3. **Final QA & Optimization** (Weeks 81-84)
+1. **Final QA & Optimization** (Weeks 81-84)
 
-  - Comprehensive testing suite
-  - Performance benchmarking
-  - Cross-platform compatibility
-  - **Dependencies**: Alpha testing
-  - **Deliverable**: Gold master build
+- Comprehensive testing suite
+- Performance benchmarking
+- Cross-platform compatibility
+- **Dependencies**: Alpha testing
+- **Deliverable**: Gold master build
 
-4. **Launch & Community Building** (Weeks 85-86)
+1. **Launch & Community Building** (Weeks 85-86)
 
-  - Marketing and community outreach
-  - Documentation completion
-  - Launch event and initial support
-  - **Dependencies**: Gold master
-  - **Deliverable**: Public release
+- Marketing and community outreach
+- Documentation completion
+- Launch event and initial support
+- **Dependencies**: Gold master
+- **Deliverable**: Public release
 
 ### Milestones
 

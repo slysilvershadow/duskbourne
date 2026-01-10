@@ -115,9 +115,9 @@ Environmental presentation must scale with severity.
 
 - Health decay rate += (100 - Biological_Viability) * 0.001 per tick
 - Stress decay rate += Cognitive_Pressure * 0.01 per tick
-- Skill success chance *= (1 - (Structural_Integrity / 100) * 0.5)
+- Skill success chance *= (1 - (Structural_Integrity / 100)* 0.5)
 - Action energy cost += Environmental_Stability * 0.01
-- Movement speed *= (1 - (Environmental_Stability / 100) * 0.2)
+- Movement speed *= (1 - (Environmental_Stability / 100)* 0.2)
 
 **AI Behavior Thresholds:**
 

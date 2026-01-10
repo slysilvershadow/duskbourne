@@ -109,15 +109,15 @@ Narratives arise from:
 
 For detailed specifications of all systems, see:
 
-| Document | Description |
-|----------|-------------|
-| **[design.md](./design.md)** | Complete Game Design Document |
-| **[02-technical/architecture.md](../02-technical/architecture.md)** | Technical implementation details |
-| **[02-technical/tdd.md](../02-technical/tdd.md)** | Technical Design Doctrine (non-negotiable rules) |
-| **[03-world/](../03-world/)** | World generation and simulation systems |
-| **[04-agents/](../04-agents/)** | AI, genetics, personality, and behavior |
-| **[05-mechanics/](../05-mechanics/)** | Actions, needs, skills, and stats |
-| **[06-resources/](../06-resources/)** | Items, crafting, and resource systems |
+| Document                                                            | Description                                      |
+|---------------------------------------------------------------------|--------------------------------------------------|
+| **[design.md](./design.md)**                                        | Complete Game Design Document                    |
+| **[02-technical/architecture.md](../02-technical/architecture.md)** | Technical implementation details                 |
+| **[02-technical/tdd.md](../02-technical/tdd.md)**                   | Technical Design Doctrine (non-negotiable rules) |
+| **[03-world/](../03-world/)**                                       | World generation and simulation systems          |
+| **[04-agents/](../04-agents/)**                                     | AI, genetics, personality, and behavior          |
+| **[05-mechanics/](../05-mechanics/)**                               | Actions, needs, skills, and stats                |
+| **[06-resources/](../06-resources/)**                               | Items, crafting, and resource systems            |
 
 ---
 

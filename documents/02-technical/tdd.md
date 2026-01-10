@@ -56,6 +56,24 @@ Simulation updates occur in ordered phases:
 
 This order is invariant.
 
+### 2.2.1 Phase Read/Write Permissions
+
+1. **Time progression**: Updates global time counters. No entity mutations.
+
+2. **Environmental systems**: May read agent positions and states for environmental effects. May emit damage/status events to agents. May not directly mutate agent components.
+
+3. **Agent needs & biology**: Updates agent needs, health, biology. May read environment state. May emit events for cognition.
+
+4. **Agent cognition & decisions**: Processes perceptions, memories, goals. Perceptions are cached components updated in biology phase. No live world queries. May enqueue actions for next phase. May not mutate world directly.
+
+5. **Actions & movement**: Executes queued actions, updates positions. May emit world reaction events.
+
+6. **World reactions & events**: Processes action consequences, updates world state. May emit further events. May enqueue cognition for next tick via events, not direct mutation.
+
+7. **Cleanup & bookkeeping**: Removes dead entities, archives events, resets phase-local state.
+
+Violations of phase permissions must panic in debug builds and hard-fail CI. No warnings. No mercy.
+
 ### 2.3 Time Scaling
 
 - Time acceleration multiplies tick frequency, not logic steps.
@@ -107,6 +125,8 @@ This order is invariant.
 ### 4.3 Event Ordering
 
 - Events are processed in deterministic order.
+- Systems declare phase-local priority integers (0-255), processed in ascending order.
+- Ties resolve by deterministic registration order, frozen at build time.
 - Event handlers must not assume execution order unless documented.
 
 **Example:** An `AgentDeath` event triggers both inventory drop and relationship updates, but the order of these effects is not guaranteed.
@@ -138,6 +158,10 @@ This order is invariant.
 ### 6.1 RNG Sources
 
 - All randomness flows from named RNG streams.
+- Streams are global but partitioned.
+- agent_rng is per-agent, seeded by entity ID + world seed + tick.
+- Systems may create substreams via split().
+- On agent rebirth, RNG reincarnates with same seed.
 - Examples:
   - world_rng
   - agent_rng
@@ -171,6 +195,9 @@ This order is invariant.
 
 - Debug tools may violate performance rules.
 - Debug tools may not violate determinism rules unless marked.
+- Debug systems compiled behind feature flags.
+- Debug systems are observers only; subscribe to events but never emit.
+- Debug systems may read all state but not mutate.
 
 ### 8.2 Observability
 
@@ -187,6 +214,34 @@ This order is invariant.
 - Simulation clarity outweighs realism.
 - Systems must fail visibly, not silently.
 - No feature is exempt from these laws.
+
+---
+
+## 10. Python Scripting Boundaries
+
+- Python scripts may emit intent events to influence simulation.
+- Python may transform YAML into compiled data at load time.
+- Python may run offline tooling (e.g., content generation).
+- Python may not directly mutate Rust state or call simulation functions live.
+- All influence through events or precomputed data.
+
+---
+
+## 11. YAML Schema Governance
+
+- Schemas are versioned with semantic versioning.
+- Breaking changes require migration functions.
+- New required fields must have defaults.
+- Saves include schema version; incompatible loads fail with migration prompt.
+
+---
+
+## 12. Testing Doctrine
+
+- A "unit" is a system or phase.
+- Canonical test pattern: fixed seed → N ticks → state snapshot hash comparison.
+- Snapshots must be serialized with stable field ordering and normalized floats (floats banned where possible).
+- Integration tests replay deterministic sequences.
 
 ---
 

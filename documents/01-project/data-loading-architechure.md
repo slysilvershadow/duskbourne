@@ -32,7 +32,6 @@
 
 ### Data Lifecycle
 
-```
 ┌─────────────────────────────────────────────────────────────┐
 │                    DEVELOPMENT TIME                         │
 ├─────────────────────────────────────────────────────────────┤
@@ -65,7 +64,6 @@
 │  World state → Binary serialization → Compression →         │
 │  Disk write → Checksum validation                           │
 └─────────────────────────────────────────────────────────────┘
-```
 
 ---
 
@@ -223,7 +221,7 @@ SimulationConfig(
 
 #### Mod Structure
 
-```
+```files
 mods/
 ├── volcanic_expansion/
 │   ├── manifest.yaml          # Mod metadata
@@ -335,14 +333,13 @@ impl ModLoader {
 
 #### Override Precedence
 
-```
 Priority (Highest to Lowest):
+
 1. Command-line overrides
 2. User config
 3. Mods (by load_order, higher = later = wins)
 4. Base content
 5. Default values
-```
 
 ---
 
@@ -666,7 +663,6 @@ SimulationConfig(
 
 ### Binary Save Format
 
-```
 ┌─────────────────────────────────────┐
 │ Header (64 bytes)                   │
 ├─────────────────────────────────────┤
@@ -685,7 +681,6 @@ SimulationConfig(
 │ - Item data                         │
 │ - Mod list                          │
 └─────────────────────────────────────┘
-```
 
 ---
 
@@ -1047,11 +1042,9 @@ mod tests {
 
 ### Data Flow at a Glance
 
-```
 YAML (human) → Rust structs (validated) → ECS components (runtime) → Binary (saves)
      ↑                                                                      ↓
    Mods (override)                                              Asset bundles (compiled)
-```
 
 ### Key Takeaways
 

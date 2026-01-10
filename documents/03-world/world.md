@@ -3,6 +3,7 @@
 **🌿 Resources**
 
 |-------|-------------------|---------------------------------------------------------------|
+
 | **#** | **Category**      | **Use Case / Notes**                                          |
 |-------|-------------------|---------------------------------------------------------------|
 | 01    | Tree              | Wood, fuel, tools, structures, sap                            |
@@ -227,103 +228,103 @@ world_layer_properties = {
 **Generation Functions**
 
 ```
-	seed()
-		Seed all random number generators for reproducible results.
-		Returns: The seed used to initialize the random number generators.
+ seed()
+  Seed all random number generators for reproducible results.
+  Returns: The seed used to initialize the random number generators.
     arrays()
-		Initialize base arrays for all simulation layers. 
-		Creates empty or default-filled NumPy arrays representing terrain, elevation, temperature, moisture, and other environmental properties.
-		
-	***Terrain Formation***
-	
+  Initialize base arrays for all simulation layers. 
+  Creates empty or default-filled NumPy arrays representing terrain, elevation, temperature, moisture, and other environmental properties.
+  
+ ***Terrain Formation***
+ 
     mantle()
-		Compute mantle convection patterns as a vector field. 
-		Simulates heat-driven convection currents within the mantle layer, used to influence tectonic plate motion.
+  Compute mantle convection patterns as a vector field. 
+  Simulates heat-driven convection currents within the mantle layer, used to influence tectonic plate motion.
     plates()
-		Generate tectonic plates using Voronoi seed points.
-		Defines tectonic plate regions on the map using randomly seeded Voronoi diagrams and assigns initial plate identifiers.
+  Generate tectonic plates using Voronoi seed points.
+  Defines tectonic plate regions on the map using randomly seeded Voronoi diagrams and assigns initial plate identifiers.
     vectors()
-		Assign drift vectors to tectonic plates based on mantle convection. 
-		Calculates the average mantle vector at each plate's center to determine the direction and magnitude of plate motion.
+  Assign drift vectors to tectonic plates based on mantle convection. 
+  Calculates the average mantle vector at each plate's center to determine the direction and magnitude of plate motion.
     motion()
-		Simulate tectonic plate movement over time.
-		Updates plate positions and their effect on the surface based on drift vectors, inertia, and collisions.
+  Simulate tectonic plate movement over time.
+  Updates plate positions and their effect on the surface based on drift vectors, inertia, and collisions.
     interact()
-		Resolve interactions between tectonic plates.
-		Identifies boundary types (convergent, divergent, transform) and determines their geophysical consequences, such as uplift or subduction.
+  Resolve interactions between tectonic plates.
+  Identifies boundary types (convergent, divergent, transform) and determines their geophysical consequences, such as uplift or subduction.
     subduct()
-		Simulate subduction zones by lowering elevation at convergent boundaries.
-		Mimics one plate sliding beneath another, contributing to trench formation, volcanoes, and crust recycling.
+  Simulate subduction zones by lowering elevation at convergent boundaries.
+  Mimics one plate sliding beneath another, contributing to trench formation, volcanoes, and crust recycling.
     uplift()
-		Simulate crustal uplift from tectonic collisions and compressions.
-		Raises terrain elevation in areas of convergent boundaries or continental collisions.
+  Simulate crustal uplift from tectonic collisions and compressions.
+  Raises terrain elevation in areas of convergent boundaries or continental collisions.
     elevation()
-		Finalize and normalize elevation values across the world.
-		Applies smoothing, scaling, and adjustments to elevation data to prepare for hydrology and climate calculations.
+  Finalize and normalize elevation values across the world.
+  Applies smoothing, scaling, and adjustments to elevation data to prepare for hydrology and climate calculations.
 
-	***Climate & Water***
-	
+ ***Climate & Water***
+ 
     ice()
-		Apply polar ice caps and glaciation based on latitude and elevation.
-		Adds ice layers in cold regions, which affect albedo, climate, and water sources.
+  Apply polar ice caps and glaciation based on latitude and elevation.
+  Adds ice layers in cold regions, which affect albedo, climate, and water sources.
     melt()
-		Simulate ice melt due to climate and seasonal temperatures.
-		Converts ice to water, routes runoff into rivers, and alters moisture levels.
+  Simulate ice melt due to climate and seasonal temperatures.
+  Converts ice to water, routes runoff into rivers, and alters moisture levels.
     isostasy()
-		Simulate isostatic rebound based on changes in surface weight.
-		Adjusts elevation dynamically due to melting ice or sediment deposition.
+  Simulate isostatic rebound based on changes in surface weight.
+  Adjusts elevation dynamically due to melting ice or sediment deposition.
 
     ***Environmental Systems***
-	
-	volcano()
-		Add volcanic activity along subduction zones and hot spots.
-		Forms volcanoes by raising elevation and modifying local terrain. May also deposit fertile soil and geothermal heat.
+ 
+ volcano()
+  Add volcanic activity along subduction zones and hot spots.
+  Forms volcanoes by raising elevation and modifying local terrain. May also deposit fertile soil and geothermal heat.
     seafloor()
-		Simulate oceanic crust formation and mid-ocean ridges.
-		Generates bathymetric features like oceanic trenches and spreading centers.
+  Simulate oceanic crust formation and mid-ocean ridges.
+  Generates bathymetric features like oceanic trenches and spreading centers.
     wind()
-		Generate global wind patterns based on latitude and pressure gradients.
-		Simulates prevailing winds, trade winds, and jet streams for use in moisture transport.
+  Generate global wind patterns based on latitude and pressure gradients.
+  Simulates prevailing winds, trade winds, and jet streams for use in moisture transport.
     moisture()
-		Distribute atmospheric moisture across the world.
-		Uses wind, elevation, and water proximity to simulate rainfall and humidity.
+  Distribute atmospheric moisture across the world.
+  Uses wind, elevation, and water proximity to simulate rainfall and humidity.
     rivers()
-		Generate river paths based on elevation and runoff flow.
-		Traces water from sources to ocean, carving channels and forming watersheds.
+  Generate river paths based on elevation and runoff flow.
+  Traces water from sources to ocean, carving channels and forming watersheds.
     erosion()
-		Simulate erosion from water, wind, and gravity.
-		Modifies elevation by removing material from high areas and depositing it in low ones.
+  Simulate erosion from water, wind, and gravity.
+  Modifies elevation by removing material from high areas and depositing it in low ones.
     soil()
-		Simulate soil formation and distribution.
-		Generates fertile land based on parent rock, erosion, moisture, and climate.
-		
+  Simulate soil formation and distribution.
+  Generates fertile land based on parent rock, erosion, moisture, and climate.
+  
     ***Ecology & Resources***
-	
-	biome()
-		Assign biomes based on elevation, moisture, and temperature.
-		Categorizes each tile into ecosystem types such as forest, desert, tundra, etc.
+ 
+ biome()
+  Assign biomes based on elevation, moisture, and temperature.
+  Categorizes each tile into ecosystem types such as forest, desert, tundra, etc.
     resources()
-		Distribute natural resources according to geology and biome.
-		Places ores, minerals, plants, and rare materials in ecologically and geologically appropriate locations.
+  Distribute natural resources according to geology and biome.
+  Places ores, minerals, plants, and rare materials in ecologically and geologically appropriate locations.
     life()
-		Seed the world with life forms based on biome and resources.
-		Simulates plant and animal population distributions with diversity and niches.
+  Seed the world with life forms based on biome and resources.
+  Simulates plant and animal population distributions with diversity and niches.
     climate()
-		Calculate global climate variables and seasonal effects.
-		Determines temperature, precipitation cycles, and long-term environmental trends.
+  Calculate global climate variables and seasonal effects.
+  Determines temperature, precipitation cycles, and long-term environmental trends.
     weather()
-		Generate local weather patterns and daily fluctuations.
-		Simulates dynamic systems like storms, droughts, blizzards, and heatwaves.
-		
+  Generate local weather patterns and daily fluctuations.
+  Simulates dynamic systems like storms, droughts, blizzards, and heatwaves.
+  
     ***Final Assembly***
-	
-	features()
-		Add major geographic features like mountains, rivers, lakes, and canyons.
-		Identifies and names significant terrain elements for map generation.
+ 
+ features()
+  Add major geographic features like mountains, rivers, lakes, and canyons.
+  Identifies and names significant terrain elements for map generation.
     build()
-		Compile and finalize the world generation process.
-	generate()
-		Runs all stages of simulation in sequence to produce a complete, playable world map.
+  Compile and finalize the world generation process.
+ generate()
+  Runs all stages of simulation in sequence to produce a complete, playable world map.
 
 ## See Also
 

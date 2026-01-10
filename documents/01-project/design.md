@@ -367,15 +367,15 @@ Duskbourne Divine is a rich, meticulously structured simulation world where geol
 
 This table links core systems for developer reference. See individual docs for details.
 
-| Need | Actions | Skills | Traits | Behaviors | Life Stages | Biomes | Resources | World Scars |
-|------|---------|--------|--------|-----------|-------------|--------|-----------|-------------|
-| Hunger | Forage, Cook | Farming, Cooking | Practical, Creative | Survival, Exploration | All (decay varies) | Forests (abundant food) | Edible plants | Viability <50: reduced yield |
-| Thirst | Drink, Forage | Tracking | Analytical | Survival | All | Wetlands (high moisture) | Water sources | Stability <60: contaminated |
-| Energy | Rest, Sleep | — | Calm, Content | Resting | All | Highlands (cold slows) | — | Pressure >40: fatigue +10% |
-| Health | Heal, Rest | Healing | Empathetic | Survival | Adult+ (immune boost) | Forests (medicinal) | Herbs | Viability <70: disease risk |
-| Morale | Socialize, Perform | Performance | Social, Optimistic | Social | Teen+ (social focus) | Settlements | — | Taboo >50: avoidance |
-| Mana | Meditate | Spellcraft | Focused | Resting | Adult+ (mana regen) | — | Magical essences | Stability <80: mana drain |
-| Social | Speak, Trade | Negotiation | Loyal, Mediator | Social | Toddler+ (interaction) | Coastal (trade) | — | Pressure >60: isolation |
+| Need   | Actions            | Skills           | Traits              | Behaviors             | Life Stages            | Biomes                   | Resources        | World Scars                 |
+|--------|--------------------|------------------|---------------------|-----------------------|------------------------|--------------------------|------------------|-----------------------------|
+| Hunger | Forage, Cook       | Farming, Cooking | Practical, Creative | Survival, Exploration | All (decay varies)     | Forests (abundant food)  | Edible plants    | Viability <50: reduced yield|
+| Thirst | Drink, Forage      | Tracking         | Analytical          | Survival              | All                    | Wetlands (high moisture) | Water sources    | Stability <60: contaminated |
+| Energy | Rest, Sleep        | —                | Calm, Content       | Resting               | All                    | Highlands (cold slows)   | —                | Pressure >40: fatigue +10%  |
+| Health | Heal, Rest         | Healing          | Empathetic          | Survival              | Adult+ (immune boost)  | Forests (medicinal)      | Herbs            | Viability <70: disease risk |
+| Morale | Socialize, Perform | Performance      | Social, Optimistic  | Social                | Teen+ (social focus)   | Settlements              | —                | Taboo >50: avoidance        |
+| Mana   | Meditate           | Spellcraft       | Focused             | Resting               | Adult+ (mana regen)    | —                        | Magical essences | Stability <80: mana drain   |
+| Social | Speak, Trade       | Negotiation      | Loyal, Mediator     | Social                | Toddler+ (interaction) | Coastal (trade)          | —                | Pressure >60: isolation     |
 
 **Key Links:**
 

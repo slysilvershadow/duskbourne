@@ -113,24 +113,24 @@ trait_compatibility = {
 
 ### Phase 2: Climate Complexity (Week 13-16)
 
-5. Atmospheric circulation modeling
-6. Precipitation and temperature patterns  
-7. Seasonal variation and weather systems
-8. Advanced biome classification
+1. Atmospheric circulation modeling
+2. Precipitation and temperature patterns  
+3. Seasonal variation and weather systems
+4. Advanced biome classification
 
 ### Phase 3: Geological Processes (Week 17-20)
 
-9. Erosion and landscape evolution
-10. Volcanic activity and mountain building
-11. Glacial processes and ice ages
-12. Soil formation and mineral deposits
+1. Erosion and landscape evolution
+2. Volcanic activity and mountain building
+3. Glacial processes and ice ages
+4. Soil formation and mineral deposits
 
 ### Phase 4: Biological Integration (Week 21-24)
 
-13. Species distribution based on geography
-14. Migration patterns and barriers
-15. Evolution simulation over geological time
-16. Human settlement patterns based on geography
+1. Species distribution based on geography
+2. Migration patterns and barriers
+3. Evolution simulation over geological time
+4. Human settlement patterns based on geography
 
 ## Technical Challenges and Solutions
 

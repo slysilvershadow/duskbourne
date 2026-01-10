@@ -114,9 +114,9 @@ See [World Generation](../03-world/world.md) for tectonic details.
 
 ### Good Table Format
 
-| Component | Description | Status |
-|-----------|-------------|--------|
-| ECS | Entity Component System | ✅ Implemented |
+| Component | Description             | Status        |
+|-----------|-------------------------|---------------|
+| ECS       | Entity Component System | ✅ Implemented |
 
 ### Good Code Example
 

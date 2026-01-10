@@ -38,30 +38,30 @@ Resources are grouped by category and use:
 
 Containers and storage are made from plant, mineral, fungal, or magical sources.
 
-| Container Type | Material Source | Capacity | Durability | Description & Use |
-| :--- | :--- | :--- | :--- | :--- |
-| **Bark Basket** | Toughhide Bark | Low | Low | Used for herbs and small goods. Degrades when wet. |
-| **Clay Pot** | Fired Clay | Medium | Medium | Used to store water, seeds, and powders. Breakable. |
-| **Sealed Jar** | Wax-lined Clay/Stone | Small | High | Used to preserve food and hold reagents. Airtight. |
-| **Resin Flask** | Molded Resin & Fiber | Small | Medium | Used to store liquids, potions, and dyes. Brittle with heat. |
-| **Woven Satchel** | Plant Fiber & Bark | Medium | Medium | Used to carry tools, scrolls, and goods. |
-| **Stone Chest** | Carved Stone | Large | Very High | Used to store valuables. Immovable. |
-| **Root Cradle** | Twisted Living Roots | Medium | Variable | Used to protect sacred items. Alive. |
-| **Crystal Casket** | Grown Crystal Shell | Small | High | Used to protect fragile/magical components. Breaks if dropped. |
-| **Fungal Pouch** | Dried Fungal Hide | Small | Low | Used to hold powders, herbs, spores. Rots over time. |
-| **Ice Box** | Permafrost/Magic Ice | Medium | High | Preserves perishable items. Only durable in cold regions. |
-| **Shell Cache** | Large Reef Shells | Medium | High | Used to store tools, bones, offerings. Waterproof. |
-| **Hanging Pod** | Seedpods/Gourds | Small | Medium | Suspended from trees/ceilings. |
-| **Magnetic Vault** | Metal & Minerals | Large | Very High | Secure storage with magical access. |
-| **Folded Hide Wrap** | Bark Leather & Vine | Tiny | Medium | Used to wrap food, coins, reagents. |
-| **Stackable Crate** | Hardened Fiber Panels | Large | Med-High | Used to organize and transport bulk items. |
+| Container Type       | Material Source       | Capacity | Durability | Description & Use                                              |
+|:---------------------|:----------------------|:---------|:-----------|:---------------------------------------------------------------|
+| **Bark Basket**      | Toughhide Bark        | Low      | Low        | Used for herbs and small goods. Degrades when wet.             |
+| **Clay Pot**         | Fired Clay            | Medium   | Medium     | Used to store water, seeds, and powders. Breakable.            |
+| **Sealed Jar**       | Wax-lined Clay/Stone  | Small    | High       | Used to preserve food and hold reagents. Airtight.             |
+| **Resin Flask**      | Molded Resin & Fiber  | Small    | Medium     | Used to store liquids, potions, and dyes. Brittle with heat.   |
+| **Woven Satchel**    | Plant Fiber & Bark    | Medium   | Medium     | Used to carry tools, scrolls, and goods.                       |
+| **Stone Chest**      | Carved Stone          | Large    | Very High  | Used to store valuables. Immovable.                            |
+| **Root Cradle**      | Twisted Living Roots  | Medium   | Variable   | Used to protect sacred items. Alive.                           |
+| **Crystal Casket**   | Grown Crystal Shell   | Small    | High       | Used to protect fragile/magical components. Breaks if dropped. |
+| **Fungal Pouch**     | Dried Fungal Hide     | Small    | Low        | Used to hold powders, herbs, spores. Rots over time.           |
+| **Ice Box**          | Permafrost/Magic Ice  | Medium   | High       | Preserves perishable items. Only durable in cold regions.      |
+| **Shell Cache**      | Large Reef Shells     | Medium   | High       | Used to store tools, bones, offerings. Waterproof.             |
+| **Hanging Pod**      | Seedpods/Gourds       | Small    | Medium     | Suspended from trees/ceilings.                                 |
+| **Magnetic Vault**   | Metal & Minerals      | Large    | Very High  | Secure storage with magical access.                            |
+| **Folded Hide Wrap** | Bark Leather & Vine   | Tiny     | Medium     | Used to wrap food, coins, reagents.                            |
+| **Stackable Crate**  | Hardened Fiber Panels | Large    | Med-High   | Used to organize and transport bulk items.                     |
 
 ---
 
 ## Base Elements & Natural Resources
 
 | Item  | Recipe                   | Station / Tool          | Skill Checks / Attributes |
-| ----- | ------------------------ | ----------------------- | ------------------------- |
+|-------|--------------------------|-------------------------|---------------------------|
 | Air   | Natural                  | None                    | None                      |
 | Water | Natural                  | None                    | None                      |
 | Grass | Natural                  | None                    | None                      |
@@ -83,7 +83,7 @@ Containers and storage are made from plant, mineral, fungal, or magical sources.
 ## Plants & Organic Materials
 
 | Item            | Recipe                  | Station / Tool       | Skill Checks / Attributes |
-| --------------- | ----------------------- | -------------------- | ------------------------- |
+|-----------------|-------------------------|----------------------|---------------------------|
 | Tree            | Seed + Water            | Gardening / None     | Gardening                 |
 | Flower          | Herb + Water            | Gardening / None     | Gardening, Perception     |
 | Bush            | Seed + Dirt             | Gardening / None     | Gardening                 |
@@ -112,7 +112,7 @@ Containers and storage are made from plant, mineral, fungal, or magical sources.
 ## Refined Materials & Processed Items
 
 | Item          | Recipe                        | Station / Tool          | Skill Checks / Attributes |
-| ------------- | ----------------------------- | ----------------------- | ------------------------- |
+|---------------|-------------------------------|-------------------------|---------------------------|
 | Wood          | Tree + Axe                    | Axe / Crafting Table    | Strength, Dexterity       |
 | Plank         | Wood + Crafting Table         | Crafting Table          | Carpentry, Dexterity      |
 | Cloth         | Cotton + Thread               | Loom / Spinning Wheel   | Tailoring, Dexterity      |
@@ -139,7 +139,7 @@ Containers and storage are made from plant, mineral, fungal, or magical sources.
 ## Tools & Weapons
 
 | Item    | Recipe                 | Station / Tool         | Skill Checks / Attributes |
-| ------- | ---------------------- | ---------------------- | ------------------------- |
+|---------|------------------------|------------------------|---------------------------|
 | Axe     | Wood + Stone           | Crafting Table         | Strength, Dexterity       |
 | Hammer  | Wood + Stone           | Crafting Table         | Strength, Dexterity       |
 | Knife   | Stone + Wood           | Crafting Table         | Dexterity, Focus          |
@@ -172,7 +172,7 @@ Containers and storage are made from plant, mineral, fungal, or magical sources.
 ## Buildings & Furniture
 
 | Item     | Recipe        | Station / Tool | Skill Checks / Attributes |
-| -------- | ------------- | -------------- | ------------------------- |
+|----------|---------------|----------------|---------------------------|
 | Nest     | Straw + Twine | Crafting Table | Dexterity, Focus          |
 | Wall     | Wood + Stone  | Crafting Table | Carpentry, Strength       |
 | Door     | Wood + Hinges | Crafting Table | Carpentry, Dexterity      |
@@ -191,7 +191,7 @@ Containers and storage are made from plant, mineral, fungal, or magical sources.
 ## Armour & Clothing
 
 | Item       | Recipe           | Station / Tool         | Skill Checks / Attributes |
-| ---------- | ---------------- | ---------------------- | ------------------------- |
+|------------|------------------|------------------------|---------------------------|
 | Chestplate | Iron + Leather   | Anvil / Crafting Table | Smithing, Tailoring       |
 | Boots      | Leather + Thread | Sewing Tools           | Tailoring, Dexterity      |
 | Helmet     | Iron + Leather   | Anvil / Crafting Table | Smithing, Tailoring       |
@@ -209,7 +209,7 @@ Containers and storage are made from plant, mineral, fungal, or magical sources.
 ## Food & Cooking
 
 | Item           | Recipe                             | Station / Tool               | Skill Checks / Attributes |
-| -------------- | ---------------------------------- | ---------------------------- | ------------------------- |
+|----------------|------------------------------------|------------------------------|---------------------------|
 | Meat           | Animal + Knife                     | Butchering Station           | Butchering, Dexterity     |
 | Fish           | Fishing Rod + Water                | Fishing Spot                 | Fishing, Dexterity        |
 | Berry          | Bush                               | Foraging                     | Foraging, Perception      |
@@ -243,7 +243,7 @@ Containers and storage are made from plant, mineral, fungal, or magical sources.
 ## Potions, Alchemy & Magical Items
 
 | Item              | Recipe                             | Station / Tool            | Skill Checks / Attributes |
-| ----------------- | ---------------------------------- | ------------------------- | ------------------------- |
+|-------------------|------------------------------------|---------------------------|---------------------------|
 | Healing Herb      | Plant + Water                      | Gardening / Foraging      | Herbalism, Perception     |
 | Healing Potion    | Healing Herb + Water + Glass Phial | Mortar & Pestle / Altar   | Alchemy, Herbalism        |
 | Stamina Potion    | Ginseng + Water + Glass Phial      | Mortar & Pestle           | Alchemy, Herbalism        |
