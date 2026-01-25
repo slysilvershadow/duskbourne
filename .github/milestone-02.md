@@ -1,32 +1,30 @@
-Milestone 02 — Core simulation loop, scheduler, deterministic RNG, logging & config
+Milestone 02 — Entity behaviors, serialization, systems & basic AI agents
 
 Status: Not Started
 
 Acceptance criteria:
-- A deterministic main simulation loop that advances ticks/frames and schedules systems
-- A pluggable scheduler (fixed-step and event-driven) with tests
-- Deterministic RNG seeding and utilities for reproducible runs
-- Centralized logging and structured run-time config loading (YAML + env override)
-- CLI flags to run headless and to run with a sample scenario loaded
+- Component serialization/deserialization implemented (YAML/JSON) with pydantic schema support
+- Core systems implemented: MovementSystem, AISystem, HealthSystem, and Scheduler stub
+- Basic agent behaviors (wander, seek, flee) implemented and demoable with sample YAML scenario
+- Unit tests for systems, serialization, and simple agent behaviors
+- Simulation loop integrates systems and loads entities from YAML
 
 Tasks:
-- Implement sim/core.py with Simulation, Scheduler, and Runner abstractions
-- Add deterministic RNG utilities (sim/util/rng.py) and seeds in config
-- Create schedulers: FixedStepScheduler and EventScheduler with unit tests
-- Centralize logging (sim/logging.py) and add structured log formatting
-- Add config loader with environment overrides (sim/config.py)
-- Add CLI flags to sim/run.py to start simulations in headless or interactive mode
-- Add tests: tests/test_simulation.py, tests/test_scheduler.py
+- Implement serialization utilities: sim/io/serializer.py (YAML/JSON + pydantic)
+- Implement component classes and add serialization hooks: sim/components/*.py
+- Implement core systems: sim/systems/movement.py, sim/systems/ai.py, sim/systems/health.py
+- Add basic agent behaviors in sim/agents/behaviors.py and example agents in sim/agents/
+- Add a sample scenario YAML in data/examples/agents_scenario.yaml
+- Add unit tests: tests/test_systems.py, tests/test_serializer.py, tests/test_agents.py
 
 Files to change/add:
-- sim/core.py
-- sim/config.py
-- sim/util/rng.py
-- sim/schedulers.py
-- sim/logging.py
-- sim/run.py (CLI flags)
-- tests/test_simulation.py, tests/test_scheduler.py
+- sim/io/serializer.py
+- sim/components/*.py
+- sim/systems/movement.py, sim/systems/ai.py, sim/systems/health.py
+- sim/agents/behaviors.py, sim/agents/*.yaml
+- data/examples/agents_scenario.yaml
+- tests/test_systems.py, tests/test_serializer.py, tests/test_agents.py
 
-References: DuskbourneHeir documentation (determinism, data-driven design, run orchestration)
+References: DuskbourneHeir documentation (agent behavior design, component-driven serialization), README guidance
 
-Notes: Keep modules small and well-documented. Use deterministic seeds by default; allow overrides via CLI and YAML. Include minimal examples in data/examples and record run metadata to results/ with timestamps and seed info. 🐣✨
+Notes: Keep modules small and well-documented, use deterministic seeds for agent RNGs, and ensure clear pydantic models for all serialized data.
