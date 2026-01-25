@@ -1,1 +1,10 @@
-# Content of data/examples/simple_scenario.yaml goes here.
+# Simple scenario used by tools/run_sim.py and tests
+config:
+  seed: 42
+  steps: 3
+  dt: 1.0
+entities:
+  - position: {x: 0.0, y: 0.0}
+    velocity: {vx: 1.0, vy: 0.5}
+  - position: {x: 10.0, y: -5.0}
+    velocity: {vx: -2.0, vy: 0.0}
