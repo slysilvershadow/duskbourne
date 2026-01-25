@@ -1,3 +1,4 @@
-# Content of tests/test_gathering.py
+# Tests for gathering.py
 
-# Your code or content here.
+def test_gather_resources():
+    assert gather_resources() == "Resources Gathered"

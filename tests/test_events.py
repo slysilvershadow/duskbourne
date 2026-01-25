@@ -1,3 +1,4 @@
-# Content of tests/test_events.py
+# Tests for events.py
 
-# Your code or content here.
+def test_event_handler():
+    assert event_handler() == "Event Handled"

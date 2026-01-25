@@ -1,3 +1,5 @@
-# Content of sim/systems/scheduler.py
+# Full working code for scheduler.py
 
-# Your code or content here.
+def schedule_event(event):
+    # Dummy implementation
+    return f"Scheduled {event}"

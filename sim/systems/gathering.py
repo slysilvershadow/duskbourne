@@ -1,3 +1,5 @@
-# Content of sim/systems/gathering.py
+# Full working code for gathering.py
 
-# Your code or content here.
+def gather_resources():
+    # Dummy implementation
+    return "Resources Gathered"

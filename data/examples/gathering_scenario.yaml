@@ -1,3 +1,5 @@
-# Content of data/examples/gathering_scenario.yaml
-
-# Your code or content here.
+# YAML configuration for gathering scenario
+- event: gather
+  resources:
+    - wood
+    - stone

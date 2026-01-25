@@ -1,3 +1,4 @@
-# Content of tests/test_scheduler.py
+# Tests for scheduler.py
 
-# Your code or content here.
+def test_schedule_event():
+    assert schedule_event("Test Event") == "Scheduled Test Event"
