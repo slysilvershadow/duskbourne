@@ -1,0 +1,1 @@
+# Content of sim/state/checkpoint.py goes here.
